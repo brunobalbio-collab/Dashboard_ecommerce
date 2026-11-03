@@ -148,43 +148,27 @@
   .mkt-row .bar{height:11px; border-radius:3px; background:var(--serie-26); min-width:2px;}
   .mkt-row .val{text-align:right; color:var(--ink-2);}
   @media (prefers-reduced-motion: reduce){ .tip{transition:none;} }
-
-  /* ===== Atualizar GitHub ===== */
-  .head-right{display:flex; flex-wrap:wrap; align-items:center; justify-content:flex-end; gap:8px; margin-left:auto;}
-  @media (max-width:640px){ .head-right{justify-content:flex-start; margin-left:0;} }
-  .gh-btn svg{display:inline-block; width:15px; height:15px; flex:none;}
-  .gh-btn{display:inline-flex; align-items:center; gap:7px; font:inherit; font-size:13px; font-weight:600;
-    padding:7px 13px; border-radius:8px; border:1px solid var(--baseline); background:var(--surface); color:var(--ink); cursor:pointer;}
-  .gh-btn:hover{border-color:var(--ink-3);}
-  .gh-btn:focus-visible, .gh-dlg button:focus-visible, .gh-dlg input:focus-visible{outline:2px solid var(--accent); outline-offset:2px;}
-  .gh-dlg{border:1px solid var(--hairline); border-radius:12px; padding:0; width:min(560px, calc(100vw - 32px)); max-height:calc(100vh - 32px); overflow:auto;
-    background:var(--surface); color:var(--ink); box-shadow:0 12px 40px rgba(0,0,0,.25);}
-  .gh-dlg::backdrop{background:rgba(0,0,0,.45);}
-  .gh-dlg[open]:not([data-modal]){position:fixed; top:40px; left:50%; transform:translateX(-50%); z-index:50;}
-  .gh-in{padding:20px 22px 18px;}
-  .gh-in h3{font-size:18px; margin-bottom:4px;}
-  .gh-step{font-size:11.5px; font-weight:600; letter-spacing:.07em; text-transform:uppercase; color:var(--ink-3); margin:16px 0 8px;}
-  .gh-grid{display:grid; grid-template-columns:1fr 1fr; gap:10px;}
-  @media (max-width:520px){ .gh-grid{grid-template-columns:1fr;} }
-  .gh-f label{display:block; font-size:12.5px; font-weight:600; color:var(--ink-2); margin-bottom:3px;}
-  .gh-f input[type=text], .gh-f input[type=password]{width:100%; font:inherit; font-size:14px; padding:7px 9px; border-radius:7px;
-    border:1px solid var(--baseline); background:var(--bg); color:var(--ink);}
-  .gh-f .hint{font-size:11.5px; color:var(--ink-3); margin-top:3px;}
-  .gh-chk{display:flex; gap:7px; align-items:flex-start; font-size:12.5px; color:var(--ink-2); margin-top:8px;}
-  .gh-drop{display:block; border:1.5px dashed var(--baseline); border-radius:9px; padding:16px; text-align:center; cursor:pointer;
-    font-size:13.5px; color:var(--ink-2); background:var(--bg);}
-  .gh-drop.over{border-color:var(--accent); color:var(--ink);}
-  .gh-drop input{display:none;}
-  .gh-actions{display:flex; gap:8px; justify-content:flex-end; flex-wrap:wrap; margin-top:18px;}
-  .gh-actions button{font:inherit; font-size:13.5px; font-weight:600; padding:8px 14px; border-radius:8px; cursor:pointer;
-    border:1px solid var(--baseline); background:var(--surface); color:var(--ink);}
-  .gh-actions button.primary{background:var(--accent); border-color:var(--accent); color:#fff;}
-  .gh-actions button:disabled{opacity:.45; cursor:not-allowed;}
-  .gh-msg{margin-top:14px; font-size:13px; padding:10px 12px; border-radius:8px; display:none; line-height:1.45;}
-  .gh-msg.ok{display:block; background:var(--ok-wash); color:var(--ok-ink);}
-  .gh-msg.err{display:block; background:var(--crit-wash); color:var(--crit);}
-  .gh-msg.info{display:block; background:var(--warn-wash); color:var(--ink-2);}
-  .gh-msg a{color:inherit; font-weight:600;}
+  /* botão Atualizar GitHub */
+  .gh-btn{appearance:none; font:inherit; font-size:13px; font-weight:600; padding:6px 12px; border-radius:999px; cursor:pointer;
+    border:1px solid var(--ink); background:var(--ink); color:var(--bg);}
+  .gh-btn:hover{opacity:.88;} .gh-btn:focus-visible{outline:2px solid var(--accent); outline-offset:2px;}
+  .gh-back{position:fixed; inset:0; background:rgba(0,0,0,.45); display:flex; align-items:flex-start; justify-content:center;
+    padding:6vh 16px; z-index:50; overflow-y:auto;}
+  .gh-modal{width:100%; max-width:480px; padding:20px 22px;}
+  .gh-modal h3{font-size:17px; margin-bottom:4px;}
+  .gh-modal label{display:block; font-size:12.5px; font-weight:600; color:var(--ink-2); margin-top:12px;}
+  .gh-modal input[type=text], .gh-modal input[type=password]{width:100%; font:inherit; font-size:14px; padding:7px 10px; margin-top:4px;
+    border:1px solid var(--hairline); border-radius:6px; background:var(--bg); color:var(--ink);}
+  .gh-modal input[type=file]{margin-top:6px; font-size:13px; color:var(--ink-2); max-width:100%;}
+  .gh-row{display:grid; grid-template-columns:1fr 1fr; gap:10px;}
+  .gh-check{display:flex !important; align-items:center; gap:7px; font-weight:400 !important;}
+  .gh-actions{display:flex; gap:8px; flex-wrap:wrap; margin-top:16px;}
+  .gh-actions button{appearance:none; font:inherit; font-size:13.5px; font-weight:600; padding:7px 14px; border-radius:6px; cursor:pointer;
+    border:1px solid var(--hairline); background:var(--surface); color:var(--ink);}
+  .gh-actions button.prim{background:var(--accent); border-color:var(--accent); color:#fff;}
+  .gh-actions button:disabled{opacity:.5; cursor:default;}
+  .gh-msg{margin-top:12px; font-size:13px; white-space:pre-wrap;}
+  .gh-msg.ok{color:var(--ok-ink);} .gh-msg.err{color:var(--crit);} .gh-msg.info{color:var(--ink-2);}
 </style>
 
 <div class="wrap">
@@ -194,13 +178,7 @@
       <h1>Farol das Lojas</h1>
       <div class="sub" id="header-sub"></div>
     </div>
-    <div class="head-right">
-      <div class="status-chips" id="chips"></div>
-      <button type="button" class="gh-btn" id="gh-open" title="Enviar um novo index.html para o repositório do GitHub">
-        <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
-        Atualizar GitHub
-      </button>
-    </div>
+    <div class="status-chips"><span id="chips" style="display:contents"></span><button type="button" class="gh-btn" id="gh-open" title="Enviar uma nova versão do index.html para o GitHub Pages">Atualizar GitHub</button></div>
   </header>
 
   <nav class="tabs" role="tablist" aria-label="Visões do farol">
@@ -250,7 +228,7 @@
       </div>
       <div class="card chart-card">
         <div class="chart-title">Share por marketplace — 2026</div>
-        <div class="chart-sub">Faturamento acumulado janeiro–setembro</div>
+        <div class="chart-sub">Faturamento acumulado janeiro–outubro</div>
         <div id="share" style="padding:4px 0 10px;"></div>
       </div>
     </div>
@@ -278,7 +256,7 @@
     <section style="margin-top:24px;">
       <div class="sec-head">
         <h2>Faturamento por loja — 2026</h2>
-        <div class="sub">Cada loja somando todos os marketplaces em que vende. Valores mensais em R$. A coluna Tendência mostra a evolução de janeiro a setembro. <b>Setembro por loja é provisório:</b> o relatório Vendas_loja_performance não veio, então rateei o total válido (R$ 217.870,05) pela participação de cada loja no Vendas_por_Produtos (diferença de 1,2% entre os dois relatórios).</div>
+        <div class="sub">Cada loja somando todos os marketplaces em que vende. Valores mensais em R$. A coluna Tendência mostra a evolução de janeiro a outubro. Outubro vem direto do Vendas_loja_performance (valor exato por loja). <b>Setembro por loja continua rateado:</b> o Vendas_loja_performance de setembro não veio, então o total válido (R$ 217.870,05) foi distribuído pela participação de cada loja no Vendas_por_Produtos.</div>
       </div>
       <div class="card scroll"><table class="farol" id="tab-lojas-tabela"></table></div>
       <div class="lojas-grid" id="lojas-cards"></div>
@@ -288,7 +266,7 @@
   <div id="view-ads" role="tabpanel" aria-labelledby="tab-ads" hidden>
     <section style="margin-top:24px;">
       <div class="sec-head">
-        <h2>ADS por loja — Setembro/2026</h2>
+        <h2>ADS por loja — Outubro/2026</h2>
         <div class="sub">Gasto de anúncios de cada loja contra o próprio faturamento, para ver qual loja está "ofensora" no ADS%. Abertura por loja disponível desde agosto — meses anteriores só têm o ADS consolidado. Shopee = recargas pagas no mês (+ recarga automática, se houver); Mercado Livre, Amazon e TikTok = valores informados por você.</div>
       </div>
       <div class="card scroll"><table class="farol" id="tab-ads-tabela"></table></div>
@@ -301,7 +279,7 @@
 
     <section style="margin-top:28px;">
       <div class="sec-head">
-        <h2>ADS por loja × canal — Setembro/2026</h2>
+        <h2>ADS por loja × canal — Outubro/2026</h2>
         <div class="sub">Mesmo total de cada loja, agora aberto por canal (Shopee, Mercado Livre, Amazon, TikTok), com faturamento e ADS% ao lado para ver de onde vem o gasto e em qual loja o ADS está estourando a meta de 5% (linha colorida = mesmo farol da aba acima).</div>
       </div>
       <div class="card scroll"><table class="farol" id="tab-ads-canal-tabela"></table></div>
@@ -311,7 +289,7 @@
   <div id="view-afiliados" role="tabpanel" aria-labelledby="tab-afiliados" hidden>
     <section style="margin-top:24px;">
       <div class="sec-head">
-        <h2>Afiliados consolidado — Setembro/2026</h2>
+        <h2>Afiliados consolidado — Outubro/2026</h2>
         <div class="sub">Soma das 3 lojas com Central de Afiliados (Smith, Ranum e RFF). Zelia e Flavia ainda não têm esse relatório — não entram na soma.</div>
       </div>
       <div class="tiles" id="af-consolidado-tiles"></div>
@@ -325,8 +303,8 @@
 
     <section style="margin-top:28px;">
       <div class="sec-head">
-        <h2>Vendas por afiliados — Setembro/2026</h2>
-        <div class="sub">Central de Afiliados da Shopee (Portal de Marketing) · agora com <b>3 lojas</b> — Smith, Ranum e RFF (Zelia e Flavia ainda não enviaram o relatório dessa central). Variação mostrada é a do próprio painel da Shopee, "vs. últimos 30 dias". <b>Em setembro só vieram os prints</b> (sem os CSVs AMSAffiliatePerformance) — por isso o valor de vendas de cada loja é o arredondado do painel (ex.: R$ 20,7 mil).</div>
+        <h2>Vendas por afiliados — Outubro/2026</h2>
+        <div class="sub">Central de Afiliados da Shopee (Portal de Marketing) · agora com <b>3 lojas</b> — Smith, Ranum e RFF (Zelia e Flavia ainda não enviaram o relatório dessa central). Variação mostrada é a do próprio painel da Shopee, "vs. mesmo período anterior" (ou seja, contra setembro). <b>Em outubro também só vieram os prints</b> (sem os CSVs AMSAffiliatePerformance) — por isso o valor de vendas de cada loja é o arredondado do painel (ex.: R$ 19,3 mil).</div>
       </div>
       <div id="af-lojas"></div>
     </section>
@@ -334,7 +312,7 @@
     <section style="margin-top:28px;">
       <div class="sec-head">
         <h2>Canais mais usados pelos afiliados</h2>
-        <div class="sub">De onde vêm os pedidos que os afiliados geram — Instagram, Facebook, YouTube, vídeos/lives da Shopee ou "Outros" (majoritariamente links diretos fora do app). Mesmo painel acima, setembro/2026.</div>
+        <div class="sub">De onde vêm os pedidos que os afiliados geram — Instagram, Facebook, YouTube, vídeos/lives da Shopee ou "Outros" (majoritariamente links diretos fora do app). Mesmo painel acima, outubro/2026.</div>
       </div>
       <div class="lojas-grid" id="af-canais"></div>
     </section>
@@ -384,40 +362,33 @@
   <footer id="foot"></footer>
 </div>
 <div class="tip" id="tip"></div>
-
-<dialog class="gh-dlg" id="gh-dlg" aria-labelledby="gh-title">
-  <form method="dialog" class="gh-in" id="gh-form" onsubmit="return false">
-    <h3 id="gh-title">Atualizar o Farol no GitHub</h3>
-    <div class="sub" style="font-size:13px">Envia um novo <b>index.html</b> para o repositório. O GitHub Pages republica o site em 1–2 minutos, no mesmo endereço.</div>
-
-    <div class="gh-step">1 · Repositório</div>
-    <div class="gh-grid">
-      <div class="gh-f"><label for="gh-owner">Usuário ou organização</label><input type="text" id="gh-owner" autocomplete="off" spellcheck="false" placeholder="ex.: brunobalbio"></div>
-      <div class="gh-f"><label for="gh-repo">Repositório</label><input type="text" id="gh-repo" autocomplete="off" spellcheck="false" placeholder="ex.: farol-lojas"></div>
-      <div class="gh-f"><label for="gh-branch">Branch</label><input type="text" id="gh-branch" autocomplete="off" spellcheck="false" value="main"></div>
-      <div class="gh-f"><label for="gh-path">Arquivo no repositório</label><input type="text" id="gh-path" autocomplete="off" spellcheck="false" value="index.html"></div>
+<div class="gh-back" id="gh-back" hidden>
+  <div class="card gh-modal" role="dialog" aria-modal="true" aria-labelledby="gh-title">
+    <h3 id="gh-title">Atualizar o farol no GitHub</h3>
+    <div class="sub" style="font-size:13px">Envia o novo <b>index.html</b> direto para o repositório (commit pela API do GitHub). O GitHub Pages republica em 1–2 min.</div>
+    <div class="gh-row">
+      <div><label for="gh-owner">Usuário (dono)</label><input type="text" id="gh-owner" autocomplete="off" spellcheck="false"></div>
+      <div><label for="gh-repo">Repositório</label><input type="text" id="gh-repo" autocomplete="off" spellcheck="false"></div>
     </div>
-    <div class="gh-f" style="margin-top:10px"><label for="gh-token">Token do GitHub (fine-grained, só "Contents: Read and write" neste repositório)</label>
-      <input type="password" id="gh-token" autocomplete="off" spellcheck="false" placeholder="github_pat_…">
-      <div class="hint">O token não fica gravado no arquivo nem vai para o repositório. Ele vai só do seu navegador direto para api.github.com.</div>
-      <label class="gh-chk"><input type="checkbox" id="gh-remember"> Lembrar o token neste navegador (só marque no seu computador pessoal)</label>
+    <div class="gh-row">
+      <div><label for="gh-branch">Branch</label><input type="text" id="gh-branch" value="main" autocomplete="off" spellcheck="false"></div>
+      <div><label for="gh-path">Arquivo</label><input type="text" id="gh-path" value="index.html" autocomplete="off" spellcheck="false"></div>
     </div>
-
-    <div class="gh-step">2 · Novo arquivo do mês</div>
-    <label class="gh-drop" id="gh-drop"><input type="file" id="gh-file" accept=".html,.htm,text/html">
-      <span id="gh-file-lbl">Clique para escolher o <b>index.html</b> do mês (ou arraste aqui)</span></label>
-
-    <div class="gh-msg" id="gh-msg" role="status" aria-live="polite"></div>
-
+    <label for="gh-token">Token (fine-grained, só "Contents: Read and write" neste repositório)</label>
+    <input type="password" id="gh-token" autocomplete="off" spellcheck="false">
+    <label class="gh-check"><input type="checkbox" id="gh-remember"> Lembrar o token neste navegador (senão fica só nesta aba)</label>
+    <label for="gh-file">Novo arquivo do farol (.html)</label>
+    <input type="file" id="gh-file" accept=".html,text/html">
     <div class="gh-actions">
       <button type="button" id="gh-test">Testar conexão</button>
+      <button type="button" class="prim" id="gh-send">Enviar</button>
       <button type="button" id="gh-close">Fechar</button>
-      <button type="button" class="primary" id="gh-send" disabled>Enviar para o GitHub</button>
     </div>
-  </form>
-</dialog>
+    <div class="gh-msg info" id="gh-msg" role="status"></div>
+  </div>
+</div>
 <script>
-/* ================= DADOS (fechamento Setembro/2026 — fonte: planilhas avulsas do mês) ================= */
+/* ================= DADOS (fechamento Outubro/2026 — fonte: planilhas avulsas do mês) ================= */
 const MESES = ['Janeiro','Fevereiro','Março','Abril','Maio','Junho','Julho','Agosto','Setembro','Outubro','Novembro','Dezembro'];
 const MESES_AB = ['Jan','Fev','Mar','Abr','Mai','Jun','Jul','Ago','Set','Out','Nov','Dez'];
 
@@ -445,27 +416,35 @@ const D2026 = [
  [265812.88, 6749, 14840.00,  950,   0,    0,  2312.66, 27456.43],
  [254109.43, 5747, 12333.87,  900, 10054.26, 2564.15, -2419.49, 25191.89],
  [217870.05, 4313, 12818.58,    0,  9242.55,    0,    -4928.99, 22018.43],
+ [243271.68, 4926, 14124.00, 1000,  9154.41, 6603.21, -3856.24, 17226.54],
 ];
 // Setembro (fechamento 02/10/2026 — 1ª rodada): fat/qtd/cancelamentos = Performance_das_Vendas (soma diária: R$217.870,05 válidas,
 // 4.313 Pedidos Válidos, 165 cancelados = R$9.242,55). ADS = R$12.818,58 (Shopee = recarga paga no mês + Recarga Automática da RFF
 // de R$15,58; Meli/Amazon/TikTok informados pelo Bruno por texto). PROVISÓRIO: devoluções e prejuízo/erros ainda não enviados —
 // entram como 0, então lucro/margem de setembro estão SUPERESTIMADOS até chegar esse dado.
 // Leo+Arthur+Flávia = 4.313 × R$1,75 − R$12.476,74 = −R$4.928,99.
-const PROVISORIO = { 8: 'faltam devoluções e prejuízo/erros de setembro' }; // índice do mês → motivo
+// Outubro (fechamento 03/11/2026): fat/qtd/cancelamentos = Vendas_loja_performance (R$243.271,68 válidas, 4.926 Pedidos Válidos,
+// 168 cancelados = R$9.154,41) — bate centavo a centavo com a soma diária do Performance_das_Vendas. ADS = R$14.124,00
+// (Shopee recarga paga: Smith 4.770 · Ranum 2.600 · RFF 3.100 — nenhuma Recarga Automática; Meli/Amazon/TikTok por texto do Bruno).
+// Devoluções = R$6.603,21 = reembolsos com data em outubro do Order.return_refund: Smith Shopee R$4.433,20 + RFF Shopee R$2.170,01
+// (Ranum pendente — o arquivo enviado em 03/11 era de JUNHO). Critério escolhido pelo Bruno em 03/11.
+// Prejuízo/erros = R$1.000 (informado pelo Bruno em 03/11). Lucro = 15%×fat + 0,50×qtd − ads − dev − prej = R$17.226,54 (7,08%).
+// Leo+Arthur+Flávia = 4.926 × R$1,75 − R$12.476,74 = −R$3.856,24.
+const PROVISORIO = { 8: 'faltam devoluções e prejuízo/erros de setembro', 9: 'devoluções da Ranum Shopee ainda pendentes' }; // índice do mês → motivo
 const T2025 = [22197.14,17748.31,25409.92,29245.68,29824.91,45638.79,75368.98,50962.26,57412.15,84209.24,111126.31,94280.38];
 const DEZ_2025 = 94280.38; // meta do Jan/2026 = mês anterior
 
-// Acumulado jan–set por marketplace (soma de todas as contas em cada marketplace)
+// Acumulado jan–out por marketplace (soma de todas as contas em cada marketplace)
 const SHARE_MKT = [
- ['Shopee', 1443588.83], ['Mercado Livre', 180019.48], ['TikTok', 103819.00],
- ['Amazon', 88388.93], ['SHEIN', 72775.66], ['Outros', 6675.32],
+ ['Shopee', 1601979.93], ['Mercado Livre', 210668.27], ['TikTok', 139522.24],
+ ['Amazon', 94887.37], ['SHEIN', 84579.36], ['Outros', 6901.73],
 ];
 // Acumulado jan–set por conta (soma de todas as colunas da conta em todos os marketplaces)
 const CONTAS_MEI = [ // contas acompanhadas contra o teto MEI na sua planilha
- {nome:'Flavia (+Amora)', acum:49302.72, obs:'inclui a conta "Amora" (Mercado Livre e, em setembro, Shopee) — mesma loja, confirmado pelo Bruno em 21/08'},
- {nome:'Zelia (Dandora)', acum:61789.50, obsAlerta:true, obs:'inclui a SHEIN (Dandora) — confirme se é o mesmo CNPJ (aviso já sinalizado em julho)'},
+ {nome:'Flavia (+Amora)', acum:53069.89, obs:'inclui a conta "Amora" (Mercado Livre e, em setembro, Shopee) — mesma loja, confirmado pelo Bruno em 21/08'},
+ {nome:'Zelia (Dandora)', acum:64520.92, obsAlerta:true, obs:'inclui a SHEIN (Dandora) — confirme se é o mesmo CNPJ (aviso já sinalizado em julho)'},
 ];
-const CONTAS_OUTRAS = [ ['Smith',800004.25], ['Ranum',612295.59], ['RFF',366516.60] ];
+const CONTAS_OUTRAS = [ ['Smith',900125.12], ['Ranum',676427.95], ['RFF',438869.86] ];
 
 /* ================= REGRAS DO FAROL (edite aqui para mudar os limiares) ================= */
 const REGRAS = {
@@ -480,6 +459,9 @@ const REGRAS = {
 const fmtR$ = v => new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL',maximumFractionDigits:0}).format(v);
 const fmtR$c = v => new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL',minimumFractionDigits:2}).format(v);
 const fmtPct = v => v.toLocaleString('pt-BR',{minimumFractionDigits:1,maximumFractionDigits:1}) + '%';
+// margem perto de um limite do farol (8% / 10%) ganha 2 casas, para a cor não parecer contradizer o número (ex.: 7,97% vermelho)
+const fmtPctM = v => [REGRAS.margem.amarelo, REGRAS.margem.verde].some(l=>Math.abs(v-l)<0.05)
+  ? v.toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2}) + '%' : fmtPct(v);
 const S = {ok:'ok', warn:'warn', crit:'crit', off:'off'};
 const farolAds = p => !Number.isFinite(p) ? S.off : (p<=REGRAS.ads.verde ? S.ok : (p<=REGRAS.ads.amarelo ? S.warn : S.crit));
 const farolMargem = p => !Number.isFinite(p) ? S.off : (p>=REGRAS.margem.verde ? S.ok : (p>=REGRAS.margem.amarelo ? S.warn : S.crit));
@@ -510,12 +492,12 @@ const total25JanJul = T2025.slice(0,7).reduce((a,b)=>a+b,0);
 
 /* ================= header, chips, tiles ================= */
 document.getElementById('header-sub').innerHTML =
-  `Fechamento de ${ult.mes} de 2026 · ${rows.length} meses fechados · atualizado em 02/10/2026${PROVISORIO[rows.length-1] ? ' · <b>'+ult.mes+' provisório</b> ('+PROVISORIO[rows.length-1]+')' : ''}`;
+  `Fechamento de ${ult.mes} de 2026 · ${rows.length} meses fechados · atualizado em 03/11/2026${PROVISORIO[rows.length-1] ? ' · <b>'+ult.mes+' provisório</b> ('+PROVISORIO[rows.length-1]+')' : ''}`;
 
 const chips = [
   {s:ult.fFat, t:`Faturamento ${NOME_S[ult.fFat].toLowerCase()}`},
   {s:ult.fAds, t: Number.isFinite(ult.adsPct) ? `ADS ${fmtPct(ult.adsPct)}` : 'ADS aguardando dados'},
-  {s:ult.fMar, t: Number.isFinite(ult.margem) ? `Margem ${fmtPct(ult.margem)}${PROVISORIO[rows.length-1]?' (provisória)':''}` : 'Margem aguardando ADS'},
+  {s:ult.fMar, t: Number.isFinite(ult.margem) ? `Margem ${fmtPctM(ult.margem)}${PROVISORIO[rows.length-1]?' (provisória)':''}` : 'Margem aguardando ADS'},
 ];
 document.getElementById('chips').innerHTML = chips.map(c=>
   `<span class="chip ${c.s}"><span class="dot"></span>${c.t}</span>`).join('');
@@ -523,7 +505,7 @@ document.getElementById('chips').innerHTML = chips.map(c=>
 const varJul = (ult.total/rows[rows.length-2].total-1)*100;
 document.getElementById('tiles').innerHTML = [
   {l:`Faturamento · ${ult.mes}`, v:fmtR$(ult.total), d:`<span class="${varJul>=0?'up':'down'}">${varJul>=0?'▲':'▼'} ${fmtPct(Math.abs(varJul))}</span> vs ${rows[rows.length-2].ab}`},
-  {l:`Lucro · ${ult.mes}`, v: Number.isFinite(ult.lucro) ? fmtR$(ult.lucro) : '—', d: Number.isFinite(ult.margem) ? `margem de ${fmtPct(ult.margem)}${PROVISORIO[rows.length-1]?' · <b style="color:var(--warn)">provisório</b> — '+PROVISORIO[rows.length-1]:''}` : 'aguardando ADS do mês'},
+  {l:`Lucro · ${ult.mes}`, v: Number.isFinite(ult.lucro) ? fmtR$(ult.lucro) : '—', d: Number.isFinite(ult.margem) ? `margem de ${fmtPctM(ult.margem)}${PROVISORIO[rows.length-1]?' · <b style="color:var(--warn)">provisório</b> — '+PROVISORIO[rows.length-1]:''}` : 'aguardando ADS do mês'},
   {l:`ADS · ${ult.mes}`, v: Number.isFinite(ult.ads) ? fmtR$(ult.ads) : '—', d: Number.isFinite(ult.adsPct) ? `${fmtPct(ult.adsPct)} do faturamento (limite 5%)` : 'dados incompletos — faltam Zelia, Flavia e Meli/Amazon'},
   {l:'Acumulado 2026', v:fmtR$(total26), d:`lucro de ${fmtR$(lucro26)} (jan–${MESES_AB[rows.length-1].toLowerCase()}) · margem ${fmtPct(lucro26/totalComLucro*100)}`},
 ].map(t=>`<div class="card tile"><div class="label">${t.l}</div><div class="value num">${t.v}</div><div class="delta">${t.d}</div></div>`).join('');
@@ -540,7 +522,7 @@ rows.forEach(r=>{
     <td>${cell(r.fFat, fmtR$(r.total))}</td>
     <td class="num" style="color:${vsMeta>=0?'var(--ok-ink)':'var(--crit)'}">${vsMeta>=0?'+':''}${fmtPct(vsMeta)}</td>
     <td>${cellSafe(r.fAds, r.adsPct, fmtPct)}</td>
-    <td>${cellSafe(r.fMar, r.margem, fmtPct)}</td>
+    <td>${cellSafe(r.fMar, r.margem, fmtPctM)}</td>
     <td class="num">${Number.isFinite(r.lucro) ? fmtR$(r.lucro) + (PROVISORIO[rows.indexOf(r)] ? ' <span class="tag" title="'+PROVISORIO[rows.indexOf(r)]+'">prov.</span>' : '') : '<span style="color:var(--ink-3)">aguardando ADS</span>'}</td>
     <td>${cell(r.fQtd, r.qtd.toLocaleString('pt-BR'))}</td></tr>`;
 });
@@ -656,7 +638,7 @@ function hover(el, html){
     }
     s+=`<text x="${x(i)}" y="${H-8}" text-anchor="middle" font-size="10.5" fill="var(--ink-3)">${r.ab}</text>`; });
   if(pts.length){ const u=pts[pts.length-1], lastR=finite[finite.length-1].r;
-    s+=`<text x="${u[0]}" y="${u[1]-10}" text-anchor="middle" font-size="11" font-weight="600" fill="var(--ink)">${fmtPct(lastR.margem)}</text>`; }
+    s+=`<text x="${u[0]}" y="${u[1]-10}" text-anchor="middle" font-size="11" font-weight="600" fill="var(--ink)">${fmtPctM(lastR.margem)}</text>`; }
   s+=`<line x1="${m.l}" y1="${m.t+ih}" x2="${W-m.r}" y2="${m.t+ih}" stroke="var(--baseline)"/>`;
   const el=document.getElementById('chart-margem');
   el.innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Margem de lucro mensal">${s}</svg>`;
@@ -680,8 +662,9 @@ function hover(el, html){
 /* custo mensal (fluxo de caixa) vs faturamento — "Total Gasto Mês", a seu pedido em 01/09 */
 (function(){
   // gasto = célula "Total Gasto Mês" de cada aba mensal do Fluxo_De_Caixa_2025_version_1.xlsx (regime de caixa, não de competência)
-  const GASTO = { 'Dez/25':53547.12, 'Jan/26':51884.27, 'Fev/26':71068.68, 'Mar/26':78180.99,
-    'Abr/26':109609.69, 'Mai/26':139205.17, 'Jun/26':141373.65, 'Jul/26':160642.54, 'Ago/26':157393.05, 'Set/26':147474.65 };
+  // Valores relidos em 03/11/2026: de Mar/26 a Set/26 cada mês subiu ~R$110 em relação à versão anterior da planilha (lançamento incluído retroativamente).
+  const GASTO = { 'Dez/25':53547.12, 'Jan/26':51884.27, 'Fev/26':71068.68, 'Mar/26':78290.99,
+    'Abr/26':109719.69, 'Mai/26':139315.17, 'Jun/26':141483.65, 'Jul/26':160752.54, 'Ago/26':157503.05, 'Set/26':147584.65, 'Out/26':154923.71 };
   const CUSTO_FAT = [
     {mes:'Dez/25', fat:DEZ_2025},
     ...rows.map((r,i)=>({mes:`${r.ab}/26`, fat:r.total})),
@@ -729,21 +712,21 @@ document.getElementById('rules').innerHTML = `
     ${li('ok',`${REGRAS.qtd.meta.toLocaleString('pt-BR')} itens/mês ou mais`)}
     ${li('warn',`até 15% abaixo da meta (${Math.round(REGRAS.qtd.meta*0.85).toLocaleString('pt-BR')}–${(REGRAS.qtd.meta-1).toLocaleString('pt-BR')})`)}
     ${li('crit','mais de 15% abaixo da meta')}</ul>
-    <div class="mei-note">Meta = 6.000, origem "Volume de vendas estimado por mês" da planilha de precificação, confirmada por você em 24/08. Comparada contra a coluna "Qtd itens" (Pedidos Válidos). Abaixo disso a fórmula "Leo+Arthur+Flávia" tende a ficar mais apertada — Agosto ficou em 5.747 (amarelo) e Setembro em 4.313 — 28% abaixo da meta (vermelho). Critério de contagem de "Qtd itens" mudou mais de uma vez em 2026 (ver coluna na matriz) — a comparação mês a mês antes de agosto não é 100% direta.</div></div>`;
+    <div class="mei-note">Meta = 6.000, origem "Volume de vendas estimado por mês" da planilha de precificação, confirmada por você em 24/08. Comparada contra a coluna "Qtd itens" (Pedidos Válidos). Abaixo disso a fórmula "Leo+Arthur+Flávia" tende a ficar mais apertada — Agosto ficou em 5.747 (amarelo), Setembro em 4.313 e Outubro em 4.926 — 18% abaixo da meta (vermelho, mas recuperando). Critério de contagem de "Qtd itens" mudou mais de uma vez em 2026 (ver coluna na matriz) — a comparação mês a mês antes de agosto não é 100% direta.</div></div>`;
 
 document.getElementById('foot').innerHTML =
-  `Fonte: fechamento setembro/2026 (planilhas avulsas — 1ª rodada, devoluções e prejuízo pendentes) · Farol atualizado 1× ao mês — envie as <b>planilhas avulsas do mês</b> (vendas por loja, relatórios dos marketplaces, ADS, devoluções/prejuízo) na conversa do projeto <b>Farol E-commerce – Financeiro</b> e este mesmo link é republicado com o novo mês. No GitHub, use o botão <b>Atualizar GitHub</b> (topo da página) para subir o index.html novo de cada mês. Lucro calculado hoje pela estimativa da sua planilha (15% + R$ 0,50/item − ADS − devoluções − prejuízo); migração para custo real em andamento (ver aba DRE). Valores de meses fechados apenas; nada é projetado exceto onde indicado.`;
+  `Fonte: fechamento outubro/2026 (planilhas avulsas — devoluções da Ranum pendentes; setembro ainda sem devoluções/prejuízo) · Farol atualizado 1× ao mês — envie as <b>planilhas avulsas do mês</b> (vendas por loja, relatórios dos marketplaces, ADS, devoluções/prejuízo) na conversa do projeto <b>Farol E-commerce – Financeiro</b> e este mesmo link é republicado com o novo mês. Lucro calculado hoje pela estimativa da sua planilha (15% + R$ 0,50/item − ADS − devoluções − prejuízo); migração para custo real em andamento (ver aba DRE). Valores de meses fechados apenas; nada é projetado exceto onde indicado.`;
 </script>
 <script>
 /* ================= ABA POR LOJA ================= */
-// mensal = jan..set (setembro rateado — ver subtítulo da aba); mkt = acumulado por marketplace
+// mensal = jan..out (setembro rateado; outubro exato do Vendas_loja_performance); mkt = acumulado por marketplace
 const LOJAS = [
- {nome:'Smith',            mensal:[81250.39,65769.95,67622.20,63052.28,79043.30,96995.02,111950.15,125357.67,108963.29], mkt:{'Shopee':573922.60,'SHEIN':64371.26,'Mercado Livre':84552.57,'Amazon':37719.56,'TikTok':38516.69,'TEMU':921.56}},
- {nome:'Ranum',            mensal:[39148.27,53848.51,80214.60,71049.33,71029.30,71800.20,94095.37,78889.88,52220.13],  mkt:{'Shopee':427154.89,'Mercado Livre':93332.48,'Amazon':50669.36,'TikTok':41138.86}},
- {nome:'RFF',              mensal:[18372.38,12790.79,21139.92,46670.84,46909.55,72112.48,52122.81,45914.34,50483.49],  mkt:{'Shopee':331969.82,'TikTok':24163.46,'SHEIN':8280.69,'Mercado Livre':1707.42,'Magalu':395.20}},
- {nome:'Zelia (Dandora)',  mensal:[5794.99,13166.94,7142.26,7636.70,10718.63,11681.26,3959.11,853.68,835.93],        mkt:{'Shopee':61665.80,'SHEIN':123.70}},
- {nome:'Flavia (+Amora)',  mensal:[3248.56,5177.02,11089.91,7353.35,7751.86,3032.37,3188.58,3093.86,5367.21],         mkt:{'Shopee':48875.72,'Mercado Livre':427.00}},
- {nome:'Outros canais',    mensal:[481.37,704.37,2004.79,559.76,428.39,683.02,496.86,0,0],                      mkt:{'Kabum':3745.86,'Magalu':817.59,'TEMU':795.11}},
+ {nome:'Smith',            mensal:[81250.39,65769.95,67622.20,63052.28,79043.30,96995.02,111950.15,125357.67,108963.29,100120.87], mkt:{'Shopee':642624.45,'SHEIN':69981.76,'Mercado Livre':97133.91,'Amazon':42232.76,'TikTok':47170.86,'TEMU':981.37}},
+ {nome:'Ranum',            mensal:[39148.27,53848.51,80214.60,71049.33,71029.30,71800.20,94095.37,78889.88,52220.13,64132.36],  mkt:{'Shopee':460773.90,'Mercado Livre':106721.83,'Amazon':52654.60,'TikTok':56277.62}},
+ {nome:'RFF',              mensal:[18372.38,12790.79,21139.92,46670.84,46909.55,72112.48,52122.81,45914.34,50483.49,72353.26],  mkt:{'Shopee':381588.37,'TikTok':36073.77,'SHEIN':14426.99,'Mercado Livre':6385.52,'Magalu':395.20}},
+ {nome:'Zelia (Dandora)',  mensal:[5794.99,13166.94,7142.26,7636.70,10718.63,11681.26,3959.11,853.68,835.93,2731.42],        mkt:{'Shopee':64350.32,'SHEIN':170.60}},
+ {nome:'Flavia (+Amora)',  mensal:[3248.56,5177.02,11089.91,7353.35,7751.86,3032.37,3188.58,3093.86,5367.21,3767.17],         mkt:{'Shopee':52642.89,'Mercado Livre':427.00}},
+ {nome:'Outros canais',    mensal:[481.37,704.37,2004.79,559.76,428.39,683.02,496.86,0,0,166.60],                      mkt:{'Kabum':3912.46,'Magalu':817.59,'TEMU':795.11}},
 ];
 LOJAS.forEach(l=> l.total = l.mensal.reduce((a,b)=>a+b,0));
 
@@ -792,12 +775,16 @@ function spark(vals, w=110, h=26){
 // "ROAS Protection Free Ads Credit Rebate" ficam de fora (bônus da Shopee, não dinheiro pago).
 // Meli/Amazon/TikTok informados pelo Bruno em 02/10. RFF passou a ter ADS de Meli (R$98) — novo em setembro.
 // fat = faturamento de setembro por loja, RATEADO (Vendas_loja_performance não veio): total válido × participação no Vendas_por_Produtos.
+// OUTUBRO/2026: Smith Shopee 4.770,00 (1.020+800 pago do pacote+650+550+600+650+500) · Ranum Shopee 2.600,00 (50+500+800 pago+500+750)
+// · RFF Shopee 3.100,00 (800 pago+500+500+575+725). NENHUMA Recarga Automática em outubro (RFF confirmada desativada).
+// Excluídos: Crédito Gratuito 140 dos pacotes, Free Ads Credit e ROAS Protection. Meli/Amazon/TikTok informados pelo Bruno em 03/11.
+// fat = Vendas_loja_performance de outubro (exato).
 const ADS_LOJAS = [
-  {nome:'Smith',            ads:5723.00, fat:108963.29},
-  {nome:'Ranum',             ads:3870.00, fat:52220.13},
-  {nome:'RFF',                ads:3225.58, fat:50483.49},
-  {nome:'Zelia (Dandora)',   ads:0,       fat:835.93},
-  {nome:'Flavia (+Amora)',   ads:0,       fat:5367.21},
+  {nome:'Smith',            ads:5845.00, fat:100120.87},
+  {nome:'Ranum',             ads:4141.00, fat:64132.36},
+  {nome:'RFF',                ads:4138.00, fat:72353.26},
+  {nome:'Zelia (Dandora)',   ads:0,       fat:2731.42},
+  {nome:'Flavia (+Amora)',   ads:0,       fat:3767.17},
 ];
 ADS_LOJAS.forEach(l=>{ l.pct = l.fat>0 ? l.ads/l.fat*100 : NaN; l.f = farolAds(l.pct); });
 ADS_LOJAS.sort((a,b)=> (Number.isFinite(b.pct)?b.pct:-1) - (Number.isFinite(a.pct)?a.pct:-1)); // pior primeiro (ofensora no topo)
@@ -809,7 +796,7 @@ ADS_LOJAS.sort((a,b)=> (Number.isFinite(b.pct)?b.pct:-1) - (Number.isFinite(a.pc
     h += `<tr><td>${l.nome}</td><td class="num">${fmtR$c(l.ads)}</td><td class="num">${fmtR$(l.fat)}</td>
       <td>${cellSafe(l.f, l.pct, fmtPct)}</td></tr>`;
   });
-  h += `<tr class="total-row"><td>TOTAL Setembro</td><td class="num">${fmtR$c(totAds)}</td><td class="num">${fmtR$(totFat)}</td>
+  h += `<tr class="total-row"><td>TOTAL ${ult.mes}</td><td class="num">${fmtR$c(totAds)}</td><td class="num">${fmtR$(totFat)}</td>
     <td>${cell(farolAds(totAds/totFat*100), fmtPct(totAds/totFat*100))}</td></tr></tbody>`;
   document.getElementById('tab-ads-tabela').innerHTML = h;
 })();
@@ -844,9 +831,9 @@ ADS_LOJAS.sort((a,b)=> (Number.isFinite(b.pct)?b.pct:-1) - (Number.isFinite(a.pc
 
 /* ADS por loja × canal (Shopee = recarga paga no mês, ver nota acima; RFF Shopee inclui R$562,87 de Recarga Automática) */
 const ADS_LOJAS_CANAL = [
-  {nome:'Smith',          canais:{Shopee:4435.00, 'Mercado Livre':744.00, Amazon:105.00, TikTok:439.00}},
-  {nome:'Ranum',           canais:{Shopee:1940.00, 'Mercado Livre':216.00, Amazon:999.00, TikTok:715.00}},
-  {nome:'RFF',              canais:{Shopee:2565.58, 'Mercado Livre':98.00,  Amazon:0,       TikTok:562.00}},
+  {nome:'Smith',          canais:{Shopee:4770.00, 'Mercado Livre':413.00, Amazon:142.00, TikTok:520.00}},
+  {nome:'Ranum',           canais:{Shopee:2600.00, 'Mercado Livre':565.00, Amazon:3.00,   TikTok:973.00}},
+  {nome:'RFF',              canais:{Shopee:3100.00, 'Mercado Livre':236.00, Amazon:0,       TikTok:802.00}},
   {nome:'Zelia (Dandora)', canais:{Shopee:0,       'Mercado Livre':0,      Amazon:0,       TikTok:0}},
   {nome:'Flavia (+Amora)', canais:{Shopee:0,       'Mercado Livre':0,      Amazon:0,       TikTok:0}},
 ];
@@ -867,7 +854,7 @@ const ADS_LOJAS_CANAL = [
       <td>${cellSafe(ref.f, ref.pct, fmtPct)}</td></tr>`;
   });
   const totFatGeral = ADS_LOJAS.reduce((a,l)=>a+l.fat,0);
-  h += `<tr class="total-row"><td>TOTAL Setembro</td>${CANAIS.map(c=>`<td class="num">${fmtR$c(totCanal[c])}</td>`).join('')}
+  h += `<tr class="total-row"><td>TOTAL ${ult.mes}</td>${CANAIS.map(c=>`<td class="num">${fmtR$c(totCanal[c])}</td>`).join('')}
     <td class="num">${fmtR$c(totGeral)}</td><td class="num">${fmtR$(totFatGeral)}</td>
     <td>${cell(farolAds(totGeral/totFatGeral*100), fmtPct(totGeral/totFatGeral*100))}</td></tr></tbody>`;
   document.getElementById('tab-ads-canal-tabela').innerHTML = h;
@@ -915,42 +902,42 @@ const ADS_LOJAS_CANAL = [
 </script>
 <script>
 /* ================= ABA AFILIADOS (Setembro/2026 — Central de Afiliados Shopee, 3 lojas) ================= */
-const AF_LOJAS = [ // SETEMBRO/2026 — prints do painel "Principais Indicadores" (vendas arredondadas pelo painel)
+const AF_LOJAS = [ // OUTUBRO/2026 — prints do painel "Principais Indicadores" (vendas arredondadas pelo painel; "Pedidos confirmados", mês 10/2026)
   { nome:'Smith', user:'smithlt',
-    vendas:20700, vendasVar:5.91, itens:432, itensVar:-21.02, pedidos:419, pedidosVar:-20.19,
-    cliques:5800, cliquesVar:16.71, comissao:609.70, comissaoVar:20.95, roi:33.9, roiVar:-12.43,
-    compradores:418, compradoresVar:-20.08, novos:399, novosVar:-18.90,
-    canais:[{nome:'Outros',pct:38.2},{nome:'Shopee Video',pct:27.9},{nome:'Instagram',pct:22.9},{nome:'Facebook',pct:6.0},{nome:'Shopee Live',pct:2.6},{nome:'YouTube',pct:2.4}],
+    vendas:19300, vendasVar:-9.35, itens:451, itensVar:1.81, pedidos:438, pedidosVar:1.86,
+    cliques:5700, cliquesVar:-6.18, comissao:647.80, comissaoVar:2.44, roi:29.8, roiVar:-11.50,
+    compradores:437, compradoresVar:1.86, novos:410, novosVar:0.24,
+    canais:[{nome:'Outros',pct:37.2},{nome:'Shopee Video',pct:34.9},{nome:'Instagram',pct:19.4},{nome:'Facebook',pct:5.0},{nome:'Shopee Live',pct:2.1},{nome:'YouTube',pct:1.4}],
     top:[
-      {nome:'Bia Nobre Importa…', user:'biacimportados', vendas:1284.92, itens:5, pedidos:5, cliques:425, comissao:64.25, roi:20},
-      {nome:'Tec-do', user:'tec_do', vendas:1184.36, itens:24, pedidos:24, cliques:2, comissao:17.77, roi:66.7},
-      {nome:'Amanda Store', user:'amandamichele14', vendas:1158.97, itens:34, pedidos:34, cliques:568, comissao:57.95, roi:20},
-      {nome:'zMaticooBR', user:'zmaticoobr', vendas:682.91, itens:12, pedidos:11, cliques:20, comissao:10.24, roi:66.7},
-      {nome:'Priscila Pessanha', user:'pripessanha', vendas:520.04, itens:2, pedidos:1, cliques:1, comissao:7.80, roi:66.7},
+      {nome:'Amanda Store', user:'amandamichele14', vendas:1826.19, itens:53, pedidos:52, cliques:626, comissao:91.31, roi:20},
+      {nome:'Tec-do', user:'tec_do', vendas:1000.54, itens:31, pedidos:31, cliques:3, comissao:15.01, roi:66.7},
+      {nome:'GABY LOOKS', user:'96kijaqv6y', vendas:821.45, itens:3, pedidos:3, cliques:11, comissao:41.07, roi:20},
+      {nome:'Achadinhos da Bru…', user:'brulanes', vendas:518.80, itens:22, pedidos:20, cliques:215, comissao:25.94, roi:20},
+      {nome:'Opera BR', user:'operabr', vendas:427.31, itens:17, pedidos:16, cliques:0, comissao:6.41, roi:66.7},
     ] },
   { nome:'Ranum', user:'ranum_store',
-    vendas:8700, vendasVar:-23.61, itens:148, itensVar:-35.37, pedidos:134, pedidosVar:-36.49,
-    cliques:1700, cliquesVar:-27.13, comissao:225.30, comissaoVar:-27.23, roi:38.7, roiVar:4.97,
-    compradores:134, compradoresVar:-35.89, novos:127, novosVar:-35.20,
-    canais:[{nome:'Outros',pct:51.5},{nome:'Instagram',pct:22.4},{nome:'Shopee Video',pct:14.9},{nome:'Facebook',pct:7.5},{nome:'YouTube',pct:2.2},{nome:'Shopee Live',pct:1.5}],
+    vendas:10600, vendasVar:22.22, itens:152, itensVar:1.33, pedidos:150, pedidosVar:10.29,
+    cliques:2800, cliquesVar:62.79, comissao:297.70, comissaoVar:34.88, roi:35.7, roiVar:-9.39,
+    compradores:150, compradoresVar:10.29, novos:136, novosVar:5.43,
+    canais:[{nome:'Outros',pct:44.7},{nome:'Instagram',pct:28.7},{nome:'Shopee Video',pct:18.0},{nome:'Facebook',pct:7.3},{nome:'YouTube',pct:1.3}],
     top:[
-      {nome:'Tec-do', user:'tec_do', vendas:592.50, itens:13, pedidos:12, cliques:1, comissao:8.89, roi:66.7},
-      {nome:'Francielle Biff Ferr…', user:'franciellebiff', vendas:304.26, itens:2, pedidos:2, cliques:6, comissao:4.56, roi:66.7},
-      {nome:'Ofertas do dia', user:'nogsilva', vendas:293.79, itens:3, pedidos:1, cliques:0, comissao:4.41, roi:66.7},
-      {nome:'Achadinhos do Lin…', user:'lincolnsoaresleal', vendas:280.90, itens:1, pedidos:1, cliques:0, comissao:4.21, roi:66.7},
-      {nome:'Byclaushop', user:'byclaushop', vendas:280.90, itens:1, pedidos:1, cliques:13, comissao:14.05, roi:20},
+      {nome:'Kass indica', user:'kassandra_santos', vendas:950.05, itens:4, pedidos:4, cliques:301, comissao:47.50, roi:20},
+      {nome:'Tec-do', user:'tec_do', vendas:583.24, itens:9, pedidos:9, cliques:1, comissao:8.75, roi:66.7},
+      {nome:'Compre Agora', user:'edilenesantos408', vendas:549.32, itens:2, pedidos:2, cliques:16, comissao:27.47, roi:20},
+      {nome:'AfiliadoWicks', user:'henriqueandradedossant…', vendas:508.90, itens:2, pedidos:2, cliques:27, comissao:25.45, roi:20},
+      {nome:'Achados Imperdív…', user:'il1909', vendas:334.34, itens:2, pedidos:2, cliques:2, comissao:5.02, roi:66.7},
     ] },
   { nome:'RFF', user:'rafarfun',
-    vendas:10000, vendasVar:16.33, itens:183, itensVar:-1.61, pedidos:174, pedidosVar:-1.14,
-    cliques:3400, cliquesVar:12.76, comissao:293.20, comissaoVar:13.22, roi:34, roiVar:2.74,
-    compradores:172, compradoresVar:-2.27, novos:165, novosVar:-1.20,
-    canais:[{nome:'Outros',pct:38.5},{nome:'Shopee Video',pct:28.7},{nome:'Instagram',pct:21.3},{nome:'Facebook',pct:4.6},{nome:'YouTube',pct:4.0},{nome:'Shopee Live',pct:2.9}],
+    vendas:15300, vendasVar:47.78, itens:267, itensVar:39.06, pedidos:259, pedidosVar:41.53,
+    cliques:4600, cliquesVar:24.01, comissao:481.60, comissaoVar:56.43, roi:31.8, roiVar:-5.54,
+    compradores:258, compradoresVar:42.54, novos:240, novosVar:37.93,
+    canais:[{nome:'Outros',pct:41.7},{nome:'Shopee Video',pct:31.7},{nome:'Instagram',pct:17.4},{nome:'Facebook',pct:4.3},{nome:'Shopee Live',pct:3.5},{nome:'YouTube',pct:1.5}],
     top:[
-      {nome:'Edilaine Franco de…', user:'edilainefj', vendas:855.25, itens:15, pedidos:15, cliques:525, comissao:42.76, roi:20},
-      {nome:'Opera BR', user:'operabr', vendas:550.94, itens:11, pedidos:11, cliques:0, comissao:8.26, roi:66.7},
-      {nome:'Ramon', user:'ramonleonardo609', vendas:440.17, itens:5, pedidos:4, cliques:8, comissao:22.01, roi:20},
-      {nome:'Natália', user:'nataliaandrad3', vendas:437.55, itens:10, pedidos:10, cliques:265, comissao:21.88, roi:20},
-      {nome:'Tec-do', user:'tec_do', vendas:306.75, itens:7, pedidos:7, cliques:3, comissao:4.60, roi:66.7},
+      {nome:'Tec-do', user:'tec_do', vendas:1076.44, itens:17, pedidos:16, cliques:0, comissao:16.15, roi:66.7},
+      {nome:'Edilaine Franco de…', user:'edilainefj', vendas:1048.41, itens:19, pedidos:19, cliques:503, comissao:52.42, roi:20},
+      {nome:'Opera BR', user:'operabr', vendas:934.56, itens:16, pedidos:15, cliques:0, comissao:14.02, roi:66.7},
+      {nome:'Lu', user:'luconquista', vendas:730.73, itens:3, pedidos:3, cliques:55, comissao:36.54, roi:20},
+      {nome:'zMaticooBR', user:'zmaticoobr', vendas:646.31, itens:9, pedidos:9, cliques:42, comissao:9.69, roi:66.7},
     ] },
 ];
 // Fontes de tráfego (relatório da loja Ranum, julho/2026, pedidos pagos) — atribuição diferente, único dado histórico que temos
@@ -1020,7 +1007,7 @@ const AF_FONTES_JUL = {
 })();
 
 (function(){
-  const d = v => { const cls = v>=0 ? 'up':'down'; return `<span class="${cls}">${v>=0?'▲':'▼'} ${fmtPct(Math.abs(v))}</span> vs. últimos 30 dias`; };
+  const d = v => { const cls = v>=0 ? 'up':'down'; return `<span class="${cls}">${v>=0?'▲':'▼'} ${fmtPct(Math.abs(v))}</span> vs. mês anterior`; };
 
   document.getElementById('af-lojas').innerHTML = AF_LOJAS.map(af=>{
     const tiles = [
@@ -1143,175 +1130,114 @@ const DRE = [
 </script>
 
 <script>
-/* ================= ATUALIZAR GITHUB =================
-   Usa a API de conteúdo do GitHub (PUT /repos/{dono}/{repo}/contents/{arquivo}) para substituir o index.html.
-   - O token é digitado pelo usuário e só vai para api.github.com. Nunca fica escrito neste arquivo.
-   - Sem "lembrar", o token fica só nesta aba (sessionStorage) e some ao fechar.
-   - Antes de enviar, confere se o arquivo escolhido é mesmo um Farol (evita subir o arquivo errado por engano). */
+/* ================= ATUALIZAR GITHUB (botão do cabeçalho) =================
+   O token NUNCA é gravado neste HTML: vai só do navegador para api.github.com.
+   Padrão: token só na aba (sessionStorage); com "lembrar", vai para o localStorage deste navegador. */
 (function(){
   const $ = id => document.getElementById(id);
-  const dlg = $('gh-dlg');
-  const API = 'https://api.github.com';
-  const CFG_KEY = 'farol-gh-cfg', TOK_KEY = 'farol-gh-token';
-  let arquivo = null, conteudoB64 = null;
+  const back=$('gh-back'), msg=$('gh-msg');
+  const K = {cfg:'farol-gh-cfg', tok:'farol-gh-token'};
+  const sGet=(st,k)=>{ try{ return st.getItem(k); }catch(e){ return null; } };
+  const sSet=(st,k,v)=>{ try{ st.setItem(k,v); }catch(e){} };
+  const sDel=(st,k)=>{ try{ st.removeItem(k); }catch(e){} };
+  const LS=(()=>{ try{ return window.localStorage; }catch(e){ return null; } })();
+  const SS=(()=>{ try{ return window.sessionStorage; }catch(e){ return null; } })();
+  const say=(t,c)=>{ msg.className='gh-msg '+(c||'info'); msg.textContent=t; };
 
-  const store = {
-    get(k, s){ try{ return (s||localStorage).getItem(k); }catch(e){ return null; } },
-    set(k, v, s){ try{ (s||localStorage).setItem(k, v); }catch(e){} },
-    del(k){ try{ localStorage.removeItem(k); sessionStorage.removeItem(k); }catch(e){} },
-  };
-
-  function msg(tipo, html){ const m=$('gh-msg'); m.className='gh-msg '+tipo; m.innerHTML=html; }
-  function limpaMsg(){ const m=$('gh-msg'); m.className='gh-msg'; m.innerHTML=''; }
-
-  // Pré-preenche dono/repositório quando o site já está no GitHub Pages (ex.: dono.github.io/repo/)
-  function detectaPages(){
-    const h = location.hostname || '';
-    if(!h.endsWith('.github.io')) return {};
-    const owner = h.replace('.github.io','');
-    const seg = location.pathname.split('/').filter(Boolean)[0];
-    const repo = (seg && !/\.html?$/i.test(seg)) ? seg : owner + '.github.io';
-    return {owner, repo};
-  }
-
-  function carregaCfg(){
-    let cfg = {};
-    try{ cfg = JSON.parse(store.get(CFG_KEY) || '{}') || {}; }catch(e){ cfg = {}; }
-    const det = detectaPages();
-    $('gh-owner').value = cfg.owner || det.owner || '';
-    $('gh-repo').value = cfg.repo || det.repo || '';
-    $('gh-branch').value = cfg.branch || 'main';
-    $('gh-path').value = cfg.path || 'index.html';
-    const tokLocal = store.get(TOK_KEY), tokSess = store.get(TOK_KEY, window.sessionStorage);
-    $('gh-token').value = tokLocal || tokSess || '';
-    $('gh-remember').checked = !!tokLocal;
-  }
-  function salvaCfg(){
-    const cfg = { owner:$('gh-owner').value.trim(), repo:$('gh-repo').value.trim(),
-      branch:$('gh-branch').value.trim()||'main', path:$('gh-path').value.trim().replace(/^\/+/,'')||'index.html' };
-    store.set(CFG_KEY, JSON.stringify(cfg));
-    const tok = $('gh-token').value.trim();
-    store.del(TOK_KEY);
-    if(tok){ if($('gh-remember').checked) store.set(TOK_KEY, tok); else store.set(TOK_KEY, tok, window.sessionStorage); }
-    return {...cfg, token:tok};
-  }
-
-  function headers(token){
-    return { 'Accept':'application/vnd.github+json', 'Authorization':'Bearer '+token, 'X-GitHub-Api-Version':'2022-11-28' };
-  }
-  function urlArquivo(c){
-    const p = c.path.split('/').map(encodeURIComponent).join('/');
-    return `${API}/repos/${encodeURIComponent(c.owner)}/${encodeURIComponent(c.repo)}/contents/${p}`;
-  }
-  function explicaErro(status, corpo){
-    const txt = (corpo && corpo.message) ? corpo.message : '';
-    if(status===401) return 'Token inválido ou expirado. Gere um novo em GitHub → Settings → Developer settings → Fine-grained tokens.';
-    if(status===403) return 'O token não tem permissão de escrita neste repositório. Confira se ele tem <b>Contents: Read and write</b> e se o repositório está na lista dele.' + (txt?` <br><small>(${txt})</small>`:'');
-    if(status===404) return 'Repositório, branch ou arquivo não encontrado, ou o token não enxerga esse repositório. Confira usuário, nome do repositório e branch.';
-    if(status===409) return 'Conflito: o arquivo mudou no GitHub enquanto você enviava. Clique em "Enviar" de novo.';
-    if(status===422) return 'O GitHub recusou o envio (dados inválidos).' + (txt?` <br><small>(${txt})</small>`:'');
-    return `Erro ${status} do GitHub.` + (txt?` <br><small>(${txt})</small>`:'');
-  }
-  function validaCampos(c, precisaArquivo){
-    if(!c.owner || !c.repo) return 'Preencha usuário e repositório.';
-    if(!c.token) return 'Cole o token do GitHub.';
-    if(precisaArquivo && !conteudoB64) return 'Escolha o arquivo index.html do mês.';
-    return null;
-  }
-
-  async function testar(){
-    limpaMsg();
-    const c = salvaCfg(); const e = validaCampos(c, false);
-    if(e){ msg('err', e); return; }
-    msg('info','Testando conexão…');
-    try{
-      const r = await fetch(`${API}/repos/${encodeURIComponent(c.owner)}/${encodeURIComponent(c.repo)}`, {headers:headers(c.token)});
-      const j = await r.json().catch(()=>({}));
-      if(!r.ok){ msg('err', explicaErro(r.status, j)); return; }
-      const podeEscrever = j.permissions ? (j.permissions.push || j.permissions.admin) : undefined;
-      msg(podeEscrever===false ? 'err' : 'ok',
-        podeEscrever===false
-          ? `Conectou em <b>${j.full_name}</b>, mas o token <b>não tem permissão de escrita</b>.`
-          : `Conexão OK com <b>${j.full_name}</b>${j.private?' (privado)':' (público)'}. Pode enviar o arquivo.`);
-    }catch(err){ msg('err','Não consegui falar com o GitHub (sem internet ou bloqueado por este navegador/rede).'); }
-  }
-
-  function leArquivo(f){
-    limpaMsg(); arquivo = null; conteudoB64 = null; $('gh-send').disabled = true;
-    if(!f) return;
-    if(!/\.html?$/i.test(f.name)){ msg('err','Escolha um arquivo .html.'); return; }
-    if(f.size > 5*1024*1024){ msg('err','Arquivo grande demais para um Farol (mais de 5 MB). Confira se é o arquivo certo.'); return; }
-    const leitorTxt = new FileReader();
-    leitorTxt.onload = () => {
-      const txt = String(leitorTxt.result || '');
-      if(!/Farol das Lojas/.test(txt) || !/const D2026\s*=/.test(txt)){
-        msg('err','Esse arquivo não parece ser o Farol das Lojas (não encontrei o título nem os dados do farol). Envio bloqueado para não sobrescrever o site com o arquivo errado.');
-        $('gh-file-lbl').innerHTML = `<b>${f.name}</b> · recusado`;
-        return;
-      }
-      let meses = '';
-      try{ const bloco = txt.match(/const D2026\s*=\s*\[([\s\S]*?)\];/)[1]; meses = (bloco.match(/\[/g)||[]).length; }catch(e){}
-      const leitorB64 = new FileReader();
-      leitorB64.onload = () => {
-        conteudoB64 = String(leitorB64.result).split(',')[1] || '';
-        arquivo = f;
-        $('gh-file-lbl').innerHTML = `<b>${f.name}</b> · ${(f.size/1024).toLocaleString('pt-BR',{maximumFractionDigits:0})} KB${meses?` · ${meses} meses de dados`:''} · pronto para enviar`;
-        $('gh-send').disabled = false;
-      };
-      leitorB64.readAsDataURL(f);
-    };
-    leitorTxt.readAsText(f, 'utf-8');
-  }
-
-  async function enviar(){
-    limpaMsg();
-    const c = salvaCfg(); const e = validaCampos(c, true);
-    if(e){ msg('err', e); return; }
-    const alvo = `${c.owner}/${c.repo} · ${c.branch} · ${c.path}`;
-    if(!window.confirm(`Substituir ${c.path} em ${c.owner}/${c.repo} (branch ${c.branch}) pelo arquivo "${arquivo.name}"?\n\nA versão anterior continua no histórico do GitHub, se precisar voltar.`)) return;
-    $('gh-send').disabled = true; msg('info', `Enviando para <b>${alvo}</b>…`);
-    try{
-      const url = urlArquivo(c);
-      // 1) pega o "sha" da versão atual (o GitHub exige para substituir um arquivo existente)
-      let sha;
-      const g = await fetch(`${url}?ref=${encodeURIComponent(c.branch)}`, {headers:headers(c.token), cache:'no-store'});
-      if(g.ok){ sha = (await g.json()).sha; }
-      else if(g.status!==404){ const j=await g.json().catch(()=>({})); msg('err', explicaErro(g.status, j)); $('gh-send').disabled=false; return; }
-      // 2) grava a nova versão (commit)
-      const hoje = new Date().toLocaleDateString('pt-BR');
-      const body = { message:`Farol: atualização de ${hoje} (${arquivo.name})`, content:conteudoB64, branch:c.branch };
-      if(sha) body.sha = sha;
-      const p = await fetch(url, {method:'PUT', headers:{...headers(c.token),'Content-Type':'application/json'}, body:JSON.stringify(body)});
-      const j = await p.json().catch(()=>({}));
-      if(!p.ok){ msg('err', explicaErro(p.status, j)); $('gh-send').disabled=false; return; }
-      const commit = j.commit && j.commit.html_url;
-      const pages = c.repo.toLowerCase()===`${c.owner.toLowerCase()}.github.io` ? `https://${c.owner}.github.io/` : `https://${c.owner}.github.io/${c.repo}/`;
-      msg('ok', `✓ Enviado! ${commit?`<a href="${commit}" target="_blank" rel="noopener">Ver o commit</a> · `:''}<a href="https://github.com/${c.owner}/${c.repo}/actions" target="_blank" rel="noopener">acompanhar a publicação</a>.<br>
-        O site <a href="${pages}" target="_blank" rel="noopener">${pages.replace('https://','')}</a> atualiza em 1–2 minutos. Depois recarregue a página (Ctrl+F5 / ⌘+Shift+R) para ver o mês novo.`);
-    }catch(err){
-      msg('err','Não consegui falar com o GitHub (sem internet ou bloqueado por este navegador/rede).');
-      $('gh-send').disabled = false;
+  function load(){
+    let cfg={}; try{ cfg=JSON.parse((LS&&sGet(LS,K.cfg))||'{}')||{}; }catch(e){ cfg={}; }
+    const host=location.hostname||'';
+    if(/\.github\.io$/i.test(host)){
+      const dono=host.split('.')[0], seg=location.pathname.split('/').filter(Boolean)[0];
+      if(!cfg.owner) cfg.owner=dono;
+      if(!cfg.repo) cfg.repo = (seg && !/\.html?$/i.test(seg)) ? seg : host;
     }
+    $('gh-owner').value=cfg.owner||''; $('gh-repo').value=cfg.repo||'';
+    $('gh-branch').value=cfg.branch||'main'; $('gh-path').value=cfg.path||'index.html';
+    const tL=LS&&sGet(LS,K.tok), tS=SS&&sGet(SS,K.tok);
+    $('gh-token').value=tS||tL||''; $('gh-remember').checked=!!tL;
   }
-
-  function abrir(){
-    carregaCfg(); limpaMsg();
-    if(typeof dlg.showModal === 'function'){ dlg.setAttribute('data-modal',''); dlg.showModal(); } else { dlg.setAttribute('open',''); }
+  function read(){
+    const c={owner:$('gh-owner').value.trim(), repo:$('gh-repo').value.trim(),
+      branch:$('gh-branch').value.trim()||'main', path:($('gh-path').value.trim()||'index.html').replace(/^\/+/,''),
+      token:$('gh-token').value.trim()};
+    if(LS) sSet(LS,K.cfg,JSON.stringify({owner:c.owner,repo:c.repo,branch:c.branch,path:c.path}));
+    if($('gh-remember').checked){ if(LS) sSet(LS,K.tok,c.token); if(SS) sDel(SS,K.tok); }
+    else { if(LS) sDel(LS,K.tok); if(SS) sSet(SS,K.tok,c.token); }
+    return c;
   }
-  function fechar(){ if(typeof dlg.close === 'function') dlg.close(); else dlg.removeAttribute('open'); }
-
+  const api=(c,url,opt={})=>fetch('https://api.github.com'+url,{...opt, headers:{
+    'Accept':'application/vnd.github+json','Authorization':'Bearer '+c.token,'X-GitHub-Api-Version':'2022-11-28',
+    ...(opt.body?{'Content-Type':'application/json'}:{})}});
+  const encPath=p=>p.split('/').map(encodeURIComponent).join('/');
+  function check(c){
+    if(!c.owner||!c.repo) throw new Error('Preencha usuário e repositório.');
+    if(!c.token) throw new Error('Cole o token do GitHub.');
+  }
+  async function erroApi(r){
+    let t=''; try{ t=(await r.json()).message||''; }catch(e){}
+    if(r.status===401) return 'Token inválido ou expirado (401).';
+    if(r.status===403) return 'Sem permissão (403). O token precisa de "Contents: Read and write" neste repositório. '+t;
+    if(r.status===404) return 'Repositório, branch ou arquivo não encontrado (404) — confira os campos e se o token tem acesso a esse repositório.';
+    if(r.status===409) return 'Conflito (409): o arquivo mudou no GitHub enquanto você enviava. Tente de novo.';
+    if(r.status===422) return 'O GitHub recusou o envio (422). '+t;
+    return 'Erro '+r.status+'. '+t;
+  }
+  async function test(){
+    const c=read();
+    try{ check(c); }catch(e){ return say(e.message,'err'); }
+    say('Testando…');
+    try{
+      const r=await api(c,`/repos/${encodeURIComponent(c.owner)}/${encodeURIComponent(c.repo)}`);
+      if(!r.ok) return say(await erroApi(r),'err');
+      const j=await r.json();
+      const podeEscrever = j.permissions ? (j.permissions.push||j.permissions.admin||j.permissions.maintain) : null;
+      const rf=await api(c,`/repos/${encodeURIComponent(c.owner)}/${encodeURIComponent(c.repo)}/contents/${encPath(c.path)}?ref=${encodeURIComponent(c.branch)}`);
+      const arq = rf.ok ? `"${c.path}" encontrado na branch ${c.branch}.` : (rf.status===404 ? `"${c.path}" ainda não existe na branch ${c.branch} — será criado no primeiro envio.` : await erroApi(rf));
+      if(podeEscrever===false) return say(`Conectado a ${j.full_name}, mas o token NÃO tem permissão de escrita.\n${arq}`,'err');
+      say(`Conexão OK com ${j.full_name}${j.private?' (privado)':''} — permissão de escrita confirmada.\n${arq}`,'ok');
+    }catch(e){ say('Falha de rede ao falar com o GitHub: '+e.message,'err'); }
+  }
+  function b64(buf){
+    const by=new Uint8Array(buf); let bin=''; const CH=0x8000;
+    for(let i=0;i<by.length;i+=CH) bin+=String.fromCharCode.apply(null, by.subarray(i,i+CH));
+    return btoa(bin);
+  }
+  async function send(){
+    const c=read();
+    try{ check(c); }catch(e){ return say(e.message,'err'); }
+    const f=$('gh-file').files && $('gh-file').files[0];
+    if(!f) return say('Escolha o novo arquivo do farol (index.html).','err');
+    if(!/\.html?$/i.test(f.name)) return say('O arquivo precisa ser .html.','err');
+    if(f.size>5*1024*1024) return say('Arquivo maior que 5 MB — não parece ser o farol.','err');
+    const buf = f.arrayBuffer ? await f.arrayBuffer() : await new Promise((ok,ko)=>{ const fr=new FileReader(); fr.onload=()=>ok(fr.result); fr.onerror=()=>ko(fr.error); fr.readAsArrayBuffer(f); });
+    const txt=new TextDecoder('utf-8').decode(buf);
+    if(!txt.includes('Farol das Lojas') || !txt.includes('const D2026 =')) return say('Esse arquivo não parece ser o Farol das Lojas (faltam "Farol das Lojas" e "const D2026 ="). Envio cancelado.','err');
+    $('gh-send').disabled=true; $('gh-test').disabled=true; say('Enviando…');
+    try{
+      const base=`/repos/${encodeURIComponent(c.owner)}/${encodeURIComponent(c.repo)}/contents/${encPath(c.path)}`;
+      let sha;
+      const g=await api(c, base+`?ref=${encodeURIComponent(c.branch)}`);
+      if(g.ok){ sha=(await g.json()).sha; } else if(g.status!==404){ return say(await erroApi(g),'err'); }
+      const hoje=new Date().toLocaleDateString('pt-BR');
+      const body={message:`Farol: atualização de ${hoje}`, content:b64(buf), branch:c.branch};
+      if(sha) body.sha=sha;
+      const p=await api(c, base, {method:'PUT', body:JSON.stringify(body)});
+      if(!p.ok) return say(await erroApi(p),'err');
+      const j=await p.json();
+      const site=`https://${c.owner.toLowerCase()}.github.io/${c.repo.toLowerCase()===c.owner.toLowerCase()+'.github.io'?'':c.repo+'/'}`;
+      say(`Enviado! Commit ${(j.commit&&j.commit.sha||'').slice(0,7)} — "${body.message}".\nO GitHub Pages republica em 1–2 min: ${site}`,'ok');
+    }catch(e){ say('Falha de rede ao enviar: '+e.message,'err'); }
+    finally{ $('gh-send').disabled=false; $('gh-test').disabled=false; }
+  }
+  function abrir(){ load(); say(''); back.hidden=false; setTimeout(()=>$('gh-owner').focus(),0); }
+  function fechar(){ back.hidden=true; $('gh-open').focus(); }
   $('gh-open').addEventListener('click', abrir);
   $('gh-close').addEventListener('click', fechar);
-  $('gh-test').addEventListener('click', testar);
-  $('gh-send').addEventListener('click', enviar);
-  $('gh-file').addEventListener('change', e => leArquivo(e.target.files[0]));
-  $('gh-remember').addEventListener('change', () => { if(!$('gh-remember').checked) store.del(TOK_KEY); });
-  const drop = $('gh-drop');
-  ['dragenter','dragover'].forEach(ev => drop.addEventListener(ev, e => { e.preventDefault(); drop.classList.add('over'); }));
-  ['dragleave','drop'].forEach(ev => drop.addEventListener(ev, e => { e.preventDefault(); drop.classList.remove('over'); }));
-  drop.addEventListener('drop', e => { const f = e.dataTransfer && e.dataTransfer.files[0]; if(f) leArquivo(f); });
-
-  window.__farolGH = { leArquivo, enviar, testar, abrir, detectaPages }; // usado só para testes
+  back.addEventListener('click', e=>{ if(e.target===back) fechar(); });
+  document.addEventListener('keydown', e=>{ if(e.key==='Escape' && !back.hidden) fechar(); });
+  $('gh-test').addEventListener('click', test);
+  $('gh-send').addEventListener('click', send);
 })();
 </script>
 
