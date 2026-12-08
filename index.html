@@ -1,6 +1,7 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><style>:root{color-scheme:light}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 
 <title>Farol das Lojas</title>
+<meta name="robots" content="noindex,nofollow">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
 <style>
   :root{
@@ -228,7 +229,7 @@
       </div>
       <div class="card chart-card">
         <div class="chart-title">Share por marketplace — 2026</div>
-        <div class="chart-sub">Faturamento acumulado janeiro–outubro</div>
+        <div class="chart-sub">Faturamento acumulado janeiro–novembro</div>
         <div id="share" style="padding:4px 0 10px;"></div>
       </div>
     </div>
@@ -237,7 +238,7 @@
   <section>
     <div class="sec-head">
       <h2>Custo mensal (fluxo de caixa) vs. Faturamento</h2>
-      <div class="sub">"Total Gasto Mês" da sua planilha de Fluxo de Caixa, contra o faturamento do farol — a seu pedido em 01/09. <b>Atenção ao critério:</b> é o total pago no mês em caixa (inclui fatura do cartão — que paga compras de meses anteriores — parcelamentos de DAS e compras de estoque pontuais como as R$ 12,5 mil de Real Nutre + Sandálias em agosto), não é custo por regime de competência. Por isso oscila mais que uma "margem" de verdade — mas mostra bem a tendência.</div>
+      <div class="sub">"Total Gasto Mês" da sua planilha de Fluxo de Caixa, contra o faturamento do farol — a seu pedido em 01/09. <b>Atenção ao critério:</b> é o total pago no mês em caixa (inclui fatura do cartão — que paga compras de meses anteriores — parcelamentos de DAS e compras de estoque pontuais como as R$ 12,5 mil de Real Nutre + Sandálias em agosto), não é custo por regime de competência. Por isso oscila mais que uma "margem" de verdade — mas mostra bem a tendência. <b>Novembro/26 entra quando a planilha de fluxo de caixa atualizada for enviada.</b></div>
     </div>
     <div class="card scroll"><table class="farol" id="custo-fat"></table></div>
   </section>
@@ -256,7 +257,7 @@
     <section style="margin-top:24px;">
       <div class="sec-head">
         <h2>Faturamento por loja — 2026</h2>
-        <div class="sub">Cada loja somando todos os marketplaces em que vende. Valores mensais em R$. A coluna Tendência mostra a evolução de janeiro a outubro. Outubro vem direto do Vendas_loja_performance (valor exato por loja). <b>Setembro por loja continua rateado:</b> o Vendas_loja_performance de setembro não veio, então o total válido (R$ 217.870,05) foi distribuído pela participação de cada loja no Vendas_por_Produtos.</div>
+        <div class="sub">Cada loja somando todos os marketplaces em que vende. Valores mensais em R$. A coluna Tendência mostra a evolução de janeiro a novembro. Outubro e novembro vêm direto do Vendas_loja_performance (valor exato por loja). <b>Setembro por loja continua rateado:</b> o Vendas_loja_performance de setembro não veio, então o total válido (R$ 217.870,05) foi distribuído pela participação de cada loja no Vendas_por_Produtos.</div>
       </div>
       <div class="card scroll"><table class="farol" id="tab-lojas-tabela"></table></div>
       <div class="lojas-grid" id="lojas-cards"></div>
@@ -266,8 +267,8 @@
   <div id="view-ads" role="tabpanel" aria-labelledby="tab-ads" hidden>
     <section style="margin-top:24px;">
       <div class="sec-head">
-        <h2>ADS por loja — Outubro/2026</h2>
-        <div class="sub">Gasto de anúncios de cada loja contra o próprio faturamento, para ver qual loja está "ofensora" no ADS%. Abertura por loja disponível desde agosto — meses anteriores só têm o ADS consolidado. Shopee = recargas pagas no mês (+ recarga automática, se houver); Mercado Livre, Amazon e TikTok = valores informados por você.</div>
+        <h2>ADS por loja — Novembro/2026</h2>
+        <div class="sub">Gasto de anúncios de cada loja contra o próprio faturamento, para ver qual loja está "ofensora" no ADS%. Abertura por loja disponível desde agosto — meses anteriores só têm o ADS consolidado. Shopee = recargas pagas no mês (+ recarga automática, se houver — nenhuma em novembro); Mercado Livre e TikTok = valores informados por você. <b>ADS Amazon de novembro (Smith e Ranum) ainda não informado — entra como zero até chegar.</b> Atenção: em novembro as 3 lojas consumiram R$ 11.241 de anúncio na Shopee mas recarregaram R$ 8.987 — a diferença veio de bônus e de saldo recarregado em outubro.</div>
       </div>
       <div class="card scroll"><table class="farol" id="tab-ads-tabela"></table></div>
       <div class="card chart-card" style="margin-top:14px;">
@@ -279,8 +280,8 @@
 
     <section style="margin-top:28px;">
       <div class="sec-head">
-        <h2>ADS por loja × canal — Outubro/2026</h2>
-        <div class="sub">Mesmo total de cada loja, agora aberto por canal (Shopee, Mercado Livre, Amazon, TikTok), com faturamento e ADS% ao lado para ver de onde vem o gasto e em qual loja o ADS está estourando a meta de 5% (linha colorida = mesmo farol da aba acima).</div>
+        <h2>ADS por loja × canal — Novembro/2026</h2>
+        <div class="sub">Mesmo total de cada loja, agora aberto por canal (Shopee, Mercado Livre, Amazon, TikTok), com faturamento e ADS% ao lado para ver de onde vem o gasto e em qual loja o ADS está estourando a meta de 5% (linha colorida = mesmo farol da aba acima). Amazon de novembro pendente.</div>
       </div>
       <div class="card scroll"><table class="farol" id="tab-ads-canal-tabela"></table></div>
     </section>
@@ -290,7 +291,7 @@
     <section style="margin-top:24px;">
       <div class="sec-head">
         <h2>Afiliados consolidado — Outubro/2026</h2>
-        <div class="sub">Soma das 3 lojas com Central de Afiliados (Smith, Ranum e RFF). Zelia e Flavia ainda não têm esse relatório — não entram na soma.</div>
+        <div class="sub">Soma das 3 lojas com Central de Afiliados (Smith, Ranum e RFF). Zelia e Flavia ainda não têm esse relatório — não entram na soma. <b>Novembro:</b> só chegou o print da Smith (R$ 24,5 mil, +35,6%, 524 pedidos, comissão R$ 793,70) — a aba passa para novembro quando chegarem os prints de Ranum e RFF, para não misturar meses no consolidado.</div>
       </div>
       <div class="tiles" id="af-consolidado-tiles"></div>
       <div class="card scroll" style="margin-top:14px;"><table class="farol" id="af-consolidado-top"></table></div>
@@ -388,7 +389,7 @@
   </div>
 </div>
 <script>
-/* ================= DADOS (fechamento Outubro/2026 — fonte: planilhas avulsas do mês) ================= */
+/* ================= DADOS (fechamento Novembro/2026 — fonte: planilhas avulsas do mês) ================= */
 const MESES = ['Janeiro','Fevereiro','Março','Abril','Maio','Junho','Julho','Agosto','Setembro','Outubro','Novembro','Dezembro'];
 const MESES_AB = ['Jan','Fev','Mar','Abr','Mai','Jun','Jul','Ago','Set','Out','Nov','Dez'];
 
@@ -417,6 +418,7 @@ const D2026 = [
  [254109.43, 5747, 12333.87,  900, 10054.26, 2564.15, -2419.49, 25191.89],
  [217870.05, 4313, 12818.58,    0,  9242.55,    0,    -4928.99, 22018.43],
  [243271.68, 4926, 14124.00, 1000,  9154.41, 6603.21, -3856.24, 17226.54],
+ [268407.12, 5194, 12498.00,    0, 13945.78,    0,    -3387.24, 30360.07],
 ];
 // Setembro (fechamento 02/10/2026 — 1ª rodada): fat/qtd/cancelamentos = Performance_das_Vendas (soma diária: R$217.870,05 válidas,
 // 4.313 Pedidos Válidos, 165 cancelados = R$9.242,55). ADS = R$12.818,58 (Shopee = recarga paga no mês + Recarga Automática da RFF
@@ -430,21 +432,27 @@ const D2026 = [
 // (Ranum pendente — o arquivo enviado em 03/11 era de JUNHO). Critério escolhido pelo Bruno em 03/11.
 // Prejuízo/erros = R$1.000 (informado pelo Bruno em 03/11). Lucro = 15%×fat + 0,50×qtd − ads − dev − prej = R$17.226,54 (7,08%).
 // Leo+Arthur+Flávia = 4.926 × R$1,75 − R$12.476,74 = −R$3.856,24.
-const PROVISORIO = { 8: 'faltam devoluções e prejuízo/erros de setembro', 9: 'devoluções da Ranum Shopee ainda pendentes' }; // índice do mês → motivo
+// Novembro (1º envio em 08/12/2026): fat/qtd/cancelamentos = Vendas_loja_performance (R$268.407,12 válidas, 5.194 Pedidos Válidos,
+// 226 cancelados = R$13.945,78) — bate centavo a centavo com o Performance_das_Vendas. ADS = R$12.498,00 SEM AMAZON
+// (Shopee recarga paga: Smith 3.900 · Ranum 2.412 · RFF 2.675 — nenhuma Recarga Automática; Meli Smith 415 · Ranum 231 · Rafa 359;
+// TikTok Smith 519 · Ranum 974 · Rafa 1.013 — texto do Bruno em 08/12). PROVISÓRIO: devoluções, prejuízo/erros e ADS Amazon
+// ainda não enviados — entram como 0, então lucro/margem de novembro estão SUPERESTIMADOS (cada R$1.000 tira 0,37 p.p.).
+// Lucro = 15%×268.407,12 + 0,50×5.194 − 12.498 = R$30.360,07. Leo+Arthur+Flávia = 5.194 × R$1,75 − R$12.476,74 = −R$3.387,24.
+const PROVISORIO = { 8: 'faltam devoluções e prejuízo/erros de setembro', 9: 'devoluções da Ranum Shopee ainda pendentes', 10: 'faltam devoluções, prejuízo/erros e ADS Amazon — lucro superestimado' }; // índice do mês → motivo
 const T2025 = [22197.14,17748.31,25409.92,29245.68,29824.91,45638.79,75368.98,50962.26,57412.15,84209.24,111126.31,94280.38];
 const DEZ_2025 = 94280.38; // meta do Jan/2026 = mês anterior
 
-// Acumulado jan–out por marketplace (soma de todas as contas em cada marketplace)
+// Acumulado jan–nov por marketplace (soma de todas as contas em cada marketplace)
 const SHARE_MKT = [
- ['Shopee', 1601979.93], ['Mercado Livre', 210668.27], ['TikTok', 139522.24],
- ['Amazon', 94887.37], ['SHEIN', 84579.36], ['Outros', 6901.73],
+ ['Shopee', 1789684.37], ['Mercado Livre', 240287.31], ['TikTok', 176427.39],
+ ['Amazon', 102071.90], ['SHEIN', 91190.46], ['Outros', 7284.59],
 ];
-// Acumulado jan–set por conta (soma de todas as colunas da conta em todos os marketplaces)
+// Acumulado jan–nov por conta (soma de todas as colunas da conta em todos os marketplaces)
 const CONTAS_MEI = [ // contas acompanhadas contra o teto MEI na sua planilha
- {nome:'Flavia (+Amora)', acum:53069.89, obs:'inclui a conta "Amora" (Mercado Livre e, em setembro, Shopee) — mesma loja, confirmado pelo Bruno em 21/08'},
- {nome:'Zelia (Dandora)', acum:64520.92, obsAlerta:true, obs:'inclui a SHEIN (Dandora) — confirme se é o mesmo CNPJ (aviso já sinalizado em julho)'},
+ {nome:'Flavia (+Amora)', acum:74570.02, obsAlerta:true, obs:'inclui a conta "Amora" (Shopee e Mercado Livre) — mesma loja, confirmado pelo Bruno em 21/08. <b>Novembro sozinho somou R$ 21.500 (sandálias Jess)</b>: sobram R$ 6.430 até o teto. Se dezembro repetir novembro, o ano fecha em ~R$ 96 mil — acima do teto. Falar com o contador.'},
+ {nome:'Zelia (Dandora)', acum:68807.47, obsAlerta:true, obs:'inclui a SHEIN (Dandora) — confirme se é o mesmo CNPJ (aviso já sinalizado em julho)'},
 ];
-const CONTAS_OUTRAS = [ ['Smith',900125.12], ['Ranum',676427.95], ['RFF',438869.86] ];
+const CONTAS_OUTRAS = [ ['Smith',999619.89], ['Ranum',744630.24], ['RFF',513793.24] ];
 
 /* ================= REGRAS DO FAROL (edite aqui para mudar os limiares) ================= */
 const REGRAS = {
@@ -492,7 +500,7 @@ const total25JanJul = T2025.slice(0,7).reduce((a,b)=>a+b,0);
 
 /* ================= header, chips, tiles ================= */
 document.getElementById('header-sub').innerHTML =
-  `Fechamento de ${ult.mes} de 2026 · ${rows.length} meses fechados · atualizado em 03/11/2026${PROVISORIO[rows.length-1] ? ' · <b>'+ult.mes+' provisório</b> ('+PROVISORIO[rows.length-1]+')' : ''}`;
+  `Fechamento de ${ult.mes} de 2026 · ${rows.length} meses fechados · atualizado em 08/12/2026${PROVISORIO[rows.length-1] ? ' · <b>'+ult.mes+' provisório</b> ('+PROVISORIO[rows.length-1]+')' : ''}`;
 
 const chips = [
   {s:ult.fFat, t:`Faturamento ${NOME_S[ult.fFat].toLowerCase()}`},
@@ -550,7 +558,7 @@ CONTAS_MEI.forEach(c=>{
     const mesesAte = Math.ceil((teto-c.acum)/mediaMes);
     proj = `<b style="color:var(--crit)">⚠ No ritmo atual (${fmtR$(mediaMes)}/mês), projeção de ${fmtR$(projDez)} em dezembro — passa até da tolerância. Teto de R$ 81 mil estoura por volta de ${MESES[Math.min(rows.length-1+mesesAte,11)]}.</b>`;
   } else if (projDez > teto){
-    proj = `<b style="color:var(--warn)">Projeção de ${fmtR$(projDez)} em dezembro — acima do teto, dentro da tolerância de 20%.</b>`;
+    proj = `<b style="color:var(--warn)">Projeção de ${fmtR$(projDez)} em dezembro (pela média do ano, ${fmtR$(mediaMes)}/mês) — acima do teto, dentro da tolerância de 20%.</b>`;
   } else {
     proj = `Projeção de ${fmtR$(projDez)} em dezembro (${fmtPct(projDez/teto*100)} do teto) — dentro do limite no ritmo atual de ${fmtR$(mediaMes)}/mês.`;
   }
@@ -663,12 +671,13 @@ function hover(el, html){
 (function(){
   // gasto = célula "Total Gasto Mês" de cada aba mensal do Fluxo_De_Caixa_2025_version_1.xlsx (regime de caixa, não de competência)
   // Valores relidos em 03/11/2026: de Mar/26 a Set/26 cada mês subiu ~R$110 em relação à versão anterior da planilha (lançamento incluído retroativamente).
+  // Nov/26: planilha de fluxo de caixa ainda não enviada (08/12) — o mês fica fora da tabela até chegar (sem número inventado).
   const GASTO = { 'Dez/25':53547.12, 'Jan/26':51884.27, 'Fev/26':71068.68, 'Mar/26':78290.99,
     'Abr/26':109719.69, 'Mai/26':139315.17, 'Jun/26':141483.65, 'Jul/26':160752.54, 'Ago/26':157503.05, 'Set/26':147584.65, 'Out/26':154923.71 };
   const CUSTO_FAT = [
     {mes:'Dez/25', fat:DEZ_2025},
     ...rows.map((r,i)=>({mes:`${r.ab}/26`, fat:r.total})),
-  ].map(o=>({...o, gasto:GASTO[o.mes]}));
+  ].map(o=>({...o, gasto:GASTO[o.mes]})).filter(o=>Number.isFinite(o.gasto));
 
   let h = `<thead><tr><th>Mês</th><th>Faturamento</th><th>Total Gasto Mês</th><th>Gasto ÷ Faturamento</th><th>% Acumulado</th></tr></thead><tbody>`;
   let fatAcum = 0, gastoAcum = 0;
@@ -683,7 +692,7 @@ function hover(el, html){
       <td class="num" style="color:${colAcum}">${fmtPct(pctAcum)}</td></tr>`;
   });
   const totFatCusto = CUSTO_FAT.reduce((a,o)=>a+o.fat,0), totGasto = CUSTO_FAT.reduce((a,o)=>a+o.gasto,0);
-  h += `<tr class="total-row"><td>TOTAL (Dez/25–${rows[rows.length-1].ab}/26)</td><td class="num">${fmtR$(totFatCusto)}</td>
+  h += `<tr class="total-row"><td>TOTAL (Dez/25–${CUSTO_FAT[CUSTO_FAT.length-1].mes})</td><td class="num">${fmtR$(totFatCusto)}</td>
     <td class="num">${fmtR$(totGasto)}</td><td class="num">${fmtPct(totGasto/totFatCusto*100)}</td><td class="num">—</td></tr>`;
   document.getElementById('custo-fat').innerHTML = h + `</tbody>`;
 })();
@@ -712,21 +721,21 @@ document.getElementById('rules').innerHTML = `
     ${li('ok',`${REGRAS.qtd.meta.toLocaleString('pt-BR')} itens/mês ou mais`)}
     ${li('warn',`até 15% abaixo da meta (${Math.round(REGRAS.qtd.meta*0.85).toLocaleString('pt-BR')}–${(REGRAS.qtd.meta-1).toLocaleString('pt-BR')})`)}
     ${li('crit','mais de 15% abaixo da meta')}</ul>
-    <div class="mei-note">Meta = 6.000, origem "Volume de vendas estimado por mês" da planilha de precificação, confirmada por você em 24/08. Comparada contra a coluna "Qtd itens" (Pedidos Válidos). Abaixo disso a fórmula "Leo+Arthur+Flávia" tende a ficar mais apertada — Agosto ficou em 5.747 (amarelo), Setembro em 4.313 e Outubro em 4.926 — 18% abaixo da meta (vermelho, mas recuperando). Critério de contagem de "Qtd itens" mudou mais de uma vez em 2026 (ver coluna na matriz) — a comparação mês a mês antes de agosto não é 100% direta.</div></div>`;
+    <div class="mei-note">Meta = 6.000, origem "Volume de vendas estimado por mês" da planilha de precificação, confirmada por você em 24/08. Comparada contra a coluna "Qtd itens" (Pedidos Válidos). Abaixo disso a fórmula "Leo+Arthur+Flávia" tende a ficar mais apertada — Agosto ficou em 5.747 (amarelo), Setembro em 4.313, Outubro em 4.926 (vermelho) e Novembro em 5.194 — de volta ao amarelo, 13% abaixo da meta. Critério de contagem de "Qtd itens" mudou mais de uma vez em 2026 (ver coluna na matriz) — a comparação mês a mês antes de agosto não é 100% direta.</div></div>`;
 
 document.getElementById('foot').innerHTML =
-  `Fonte: fechamento outubro/2026 (planilhas avulsas — devoluções da Ranum pendentes; setembro ainda sem devoluções/prejuízo) · Farol atualizado 1× ao mês — envie as <b>planilhas avulsas do mês</b> (vendas por loja, relatórios dos marketplaces, ADS, devoluções/prejuízo) na conversa do projeto <b>Farol E-commerce – Financeiro</b> e este mesmo link é republicado com o novo mês. Lucro calculado hoje pela estimativa da sua planilha (15% + R$ 0,50/item − ADS − devoluções − prejuízo); migração para custo real em andamento (ver aba DRE). Valores de meses fechados apenas; nada é projetado exceto onde indicado.`;
+  `Fonte: fechamento novembro/2026 (planilhas avulsas — <b>novembro provisório</b>: faltam devoluções, prejuízo/erros, ADS Amazon e fluxo de caixa; outubro ainda sem devoluções da Ranum; setembro sem devoluções/prejuízo) · Farol atualizado 1× ao mês — envie as <b>planilhas avulsas do mês</b> (vendas por loja, relatórios dos marketplaces, ADS, devoluções/prejuízo) na conversa do projeto <b>Farol E-commerce – Financeiro</b> e este mesmo link é republicado com o novo mês. Lucro calculado hoje pela estimativa da sua planilha (15% + R$ 0,50/item − ADS − devoluções − prejuízo); migração para custo real em andamento (ver aba DRE). Valores de meses fechados apenas; nada é projetado exceto onde indicado.`;
 </script>
 <script>
 /* ================= ABA POR LOJA ================= */
-// mensal = jan..out (setembro rateado; outubro exato do Vendas_loja_performance); mkt = acumulado por marketplace
+// mensal = jan..nov (setembro rateado; outubro e novembro exatos do Vendas_loja_performance); mkt = acumulado por marketplace
 const LOJAS = [
- {nome:'Smith',            mensal:[81250.39,65769.95,67622.20,63052.28,79043.30,96995.02,111950.15,125357.67,108963.29,100120.87], mkt:{'Shopee':642624.45,'SHEIN':69981.76,'Mercado Livre':97133.91,'Amazon':42232.76,'TikTok':47170.86,'TEMU':981.37}},
- {nome:'Ranum',            mensal:[39148.27,53848.51,80214.60,71049.33,71029.30,71800.20,94095.37,78889.88,52220.13,64132.36],  mkt:{'Shopee':460773.90,'Mercado Livre':106721.83,'Amazon':52654.60,'TikTok':56277.62}},
- {nome:'RFF',              mensal:[18372.38,12790.79,21139.92,46670.84,46909.55,72112.48,52122.81,45914.34,50483.49,72353.26],  mkt:{'Shopee':381588.37,'TikTok':36073.77,'SHEIN':14426.99,'Mercado Livre':6385.52,'Magalu':395.20}},
- {nome:'Zelia (Dandora)',  mensal:[5794.99,13166.94,7142.26,7636.70,10718.63,11681.26,3959.11,853.68,835.93,2731.42],        mkt:{'Shopee':64350.32,'SHEIN':170.60}},
- {nome:'Flavia (+Amora)',  mensal:[3248.56,5177.02,11089.91,7353.35,7751.86,3032.37,3188.58,3093.86,5367.21,3767.17],         mkt:{'Shopee':52642.89,'Mercado Livre':427.00}},
- {nome:'Outros canais',    mensal:[481.37,704.37,2004.79,559.76,428.39,683.02,496.86,0,0,166.60],                      mkt:{'Kabum':3912.46,'Magalu':817.59,'TEMU':795.11}},
+ {nome:'Smith',            mensal:[81250.39,65769.95,67622.20,63052.28,79043.30,96995.02,111950.15,125357.67,108963.29,100120.87,99494.77], mkt:{'Shopee':711568.45,'SHEIN':74908.46,'Mercado Livre':110364.05,'Amazon':46776.73,'TikTok':54755.23,'TEMU':1246.96}},
+ {nome:'Ranum',            mensal:[39148.27,53848.51,80214.60,71049.33,71029.30,71800.20,94095.37,78889.88,52220.13,64132.36,68202.29],  mkt:{'Shopee':505463.59,'Mercado Livre':113532.43,'Amazon':55295.16,'TikTok':70339.06}},
+ {nome:'RFF',              mensal:[18372.38,12790.79,21139.92,46670.84,46909.55,72112.48,52122.81,45914.34,50483.49,72353.26,74923.38],  mkt:{'Shopee':429872.44,'TikTok':51333.11,'SHEIN':16111.39,'Mercado Livre':15963.82,'Magalu':512.47}},
+ {nome:'Zelia (Dandora)',  mensal:[5794.99,13166.94,7142.26,7636.70,10718.63,11681.26,3959.11,853.68,835.93,2731.42,4286.55],        mkt:{'Shopee':68636.87,'SHEIN':170.60}},
+ {nome:'Flavia (+Amora)',  mensal:[3248.56,5177.02,11089.91,7353.35,7751.86,3032.37,3188.58,3093.86,5367.21,3767.17,21500.13],         mkt:{'Shopee':74143.02,'Mercado Livre':427.00}},
+ {nome:'Outros canais',    mensal:[481.37,704.37,2004.79,559.76,428.39,683.02,496.86,0,0,166.60,0],                      mkt:{'Kabum':3912.46,'Magalu':817.59,'TEMU':795.11}},
 ];
 LOJAS.forEach(l=> l.total = l.mensal.reduce((a,b)=>a+b,0));
 
@@ -779,12 +788,16 @@ function spark(vals, w=110, h=26){
 // · RFF Shopee 3.100,00 (800 pago+500+500+575+725). NENHUMA Recarga Automática em outubro (RFF confirmada desativada).
 // Excluídos: Crédito Gratuito 140 dos pacotes, Free Ads Credit e ROAS Protection. Meli/Amazon/TikTok informados pelo Bruno em 03/11.
 // fat = Vendas_loja_performance de outubro (exato).
+// NOVEMBRO/2026: Smith Shopee 3.900,00 (500+400 pago do pacote+1.000+500+400 pago+1.000+100) · Ranum Shopee 2.412,00 (400 pago+535+577+400 pago+500)
+// · RFF Shopee 2.675,00 (575+400 pago+650+400 pago+650). NENHUMA Recarga Automática em novembro. Excluídos: Crédito Gratuito 20 de cada pacote,
+// Free Ads Credit (Smith 216,10 · Ranum 118,30 · RFF 150,04) e ROAS Protection (Smith 44,47 · Ranum 15,33 · RFF 24,13).
+// Meli/TikTok informados pelo Bruno em 08/12. AMAZON PENDENTE (entra como 0). fat = Vendas_loja_performance de novembro (exato).
 const ADS_LOJAS = [
-  {nome:'Smith',            ads:5845.00, fat:100120.87},
-  {nome:'Ranum',             ads:4141.00, fat:64132.36},
-  {nome:'RFF',                ads:4138.00, fat:72353.26},
-  {nome:'Zelia (Dandora)',   ads:0,       fat:2731.42},
-  {nome:'Flavia (+Amora)',   ads:0,       fat:3767.17},
+  {nome:'Smith',            ads:4834.00, fat:99494.77},
+  {nome:'Ranum',             ads:3617.00, fat:68202.29},
+  {nome:'RFF',                ads:4047.00, fat:74923.38},
+  {nome:'Zelia (Dandora)',   ads:0,       fat:4286.55},
+  {nome:'Flavia (+Amora)',   ads:0,       fat:21500.13},
 ];
 ADS_LOJAS.forEach(l=>{ l.pct = l.fat>0 ? l.ads/l.fat*100 : NaN; l.f = farolAds(l.pct); });
 ADS_LOJAS.sort((a,b)=> (Number.isFinite(b.pct)?b.pct:-1) - (Number.isFinite(a.pct)?a.pct:-1)); // pior primeiro (ofensora no topo)
@@ -829,11 +842,11 @@ ADS_LOJAS.sort((a,b)=> (Number.isFinite(b.pct)?b.pct:-1) - (Number.isFinite(a.pc
     hover(r, `<b>${l.nome}</b> — ADS <b>${fmtR$c(l.ads)}</b> · faturamento <b>${fmtR$(l.fat)}</b> · <b>${fmtPct(l.pct)}</b>`); });
 })();
 
-/* ADS por loja × canal (Shopee = recarga paga no mês, ver nota acima; RFF Shopee inclui R$562,87 de Recarga Automática) */
+/* ADS por loja × canal (Shopee = recarga paga no mês, ver nota acima). Novembro: Amazon pendente (0 até o Bruno informar). */
 const ADS_LOJAS_CANAL = [
-  {nome:'Smith',          canais:{Shopee:4770.00, 'Mercado Livre':413.00, Amazon:142.00, TikTok:520.00}},
-  {nome:'Ranum',           canais:{Shopee:2600.00, 'Mercado Livre':565.00, Amazon:3.00,   TikTok:973.00}},
-  {nome:'RFF',              canais:{Shopee:3100.00, 'Mercado Livre':236.00, Amazon:0,       TikTok:802.00}},
+  {nome:'Smith',          canais:{Shopee:3900.00, 'Mercado Livre':415.00, Amazon:0, TikTok:519.00}},
+  {nome:'Ranum',           canais:{Shopee:2412.00, 'Mercado Livre':231.00, Amazon:0,   TikTok:974.00}},
+  {nome:'RFF',              canais:{Shopee:2675.00, 'Mercado Livre':359.00, Amazon:0,       TikTok:1013.00}},
   {nome:'Zelia (Dandora)', canais:{Shopee:0,       'Mercado Livre':0,      Amazon:0,       TikTok:0}},
   {nome:'Flavia (+Amora)', canais:{Shopee:0,       'Mercado Livre':0,      Amazon:0,       TikTok:0}},
 ];
@@ -901,7 +914,7 @@ const ADS_LOJAS_CANAL = [
 })();
 </script>
 <script>
-/* ================= ABA AFILIADOS (Setembro/2026 — Central de Afiliados Shopee, 3 lojas) ================= */
+/* ================= ABA AFILIADOS (Outubro/2026 — Central de Afiliados Shopee, 3 lojas; novembro aguarda prints de Ranum e RFF) ================= */
 const AF_LOJAS = [ // OUTUBRO/2026 — prints do painel "Principais Indicadores" (vendas arredondadas pelo painel; "Pedidos confirmados", mês 10/2026)
   { nome:'Smith', user:'smithlt',
     vendas:19300, vendasVar:-9.35, itens:451, itensVar:1.81, pedidos:438, pedidosVar:1.86,
